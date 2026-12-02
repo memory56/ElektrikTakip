@@ -1523,6 +1523,24 @@ function guncellemeUygula(){
         const mevcut = (await db.ref(`${ROOT}/faturalar/${op.kayit.donem}`).once('value')).val();
         if(!mevcut || op.uzerineYaz) await db.ref(`${ROOT}/faturalar/${op.kayit.donem}`).set(op.kayit);
       }
+      if(op.tip==='kullanimAktar' || op.tip==='excelGuc'){
+        const cs = (await db.ref(`${ROOT}/cihazlar`).once('value')).val() || {};
+        const norm=x=>String(x||'').trim().toLocaleLowerCase('tr');
+        const bul=ara=>Object.keys(cs).find(k=>norm(cs[k].ad)===norm(ara)) || Object.keys(cs).find(k=>norm(cs[k].ad).startsWith(norm(ara))) || Object.keys(cs).find(k=>norm(cs[k].ad).includes(norm(ara)));
+        if(op.tip==='kullanimAktar'){
+          // Excel "Detay" sayfasındaki eski günlük süreler: yalnızca boş günlere yazılır
+          const kul = (await db.ref(`${ROOT}/kullanim`).once('value')).val() || {};
+          const upd={};
+          for(const [ara,gunler] of Object.entries(op.veri||{})){ const k=bul(ara); if(!k) continue;
+            for(const [d,h] of Object.entries(gunler)) if(!(kul[d] && kul[d][k]!=null)) upd[`${d}/${k}`]=h; }
+          if(Object.keys(upd).length) await db.ref(`${ROOT}/kullanim`).update(upd);
+        } else {
+          // Excel'deki güç değerleri: ölçülen ya da prize bağlı cihazlara dokunulmaz
+          const upd={};
+          for(const r of op.liste||[]){ const k=bul(r.ara); if(!k) continue; const c=cs[k]; if(c.priz || c.kaynak==='olculen') continue; if(+c.guc!==+r.guc) upd[`${k}/guc`]=+r.guc; }
+          if(Object.keys(upd).length) await db.ref(`${ROOT}/cihazlar`).update(upd);
+        }
+      }
       if(op.tip==='cihazAlanlar' && op.cihaz && op.alanlar){
         const cs = (await db.ref(`${ROOT}/cihazlar`).once('value')).val() || {};
         const norm=x=>String(x||'').trim().toLocaleLowerCase('tr');
