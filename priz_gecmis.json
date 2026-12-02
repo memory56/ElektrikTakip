@@ -1,88 +1,1929 @@
 {
- "priz": "bf145e8184512a154cwoq6",
- "olusturma": "2026-11-21 15:19",
+ "priz": "bf16bc61e3aa883c523kiq",
+ "olusturma": "2026-12-02 09:31",
  "kayitlar": [
   {
-   "zaman": "2026-11-21 14:36:38",
-   "kod": "switch_1",
-   "deger": "true",
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-11-21 14:39:57",
-   "kod": "switch_1",
-   "deger": "true",
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-11-21 14:39:57",
-   "kod": "countdown_1",
-   "deger": "0",
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-11-21 14:39:57",
-   "kod": "cur_power",
-   "deger": 45.1,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-11-21 15:06:51",
+   "zaman": "2026-11-30 18:00:13",
    "kod": "add_ele",
-   "deger": 0.022,
+   "deger": 0.009,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-11-21 15:14:57",
+   "zaman": "2026-12-01 10:06:03",
+   "kod": "switch_1",
+   "deger": "true",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:06:07",
+   "kod": "add_ele",
+   "deger": 0.001,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:06:09",
    "kod": "cur_power",
-   "deger": 44.8,
+   "deger": 1074.1,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-11-21 15:14:59",
+   "zaman": "2026-12-01 10:06:34",
    "kod": "cur_power",
-   "deger": 44.7,
+   "deger": 1071.6,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-11-21 15:15:09",
+   "zaman": "2026-12-01 10:08:09",
    "kod": "cur_power",
-   "deger": 44.8,
+   "deger": 1073.0,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-11-21 15:15:14",
-   "kod": "cur_power",
-   "deger": 44.6,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-11-21 15:15:19",
-   "kod": "cur_power",
-   "deger": 44.8,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-11-21 15:15:44",
+   "zaman": "2026-12-01 10:08:19",
    "kod": "switch_1",
    "deger": "false",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-11-21 15:15:46",
+   "zaman": "2026-12-01 10:08:21",
    "kod": "cur_power",
    "deger": 0.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:08:26",
+   "kod": "switch_1",
+   "deger": "true",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:08:26",
+   "kod": "countdown_1",
+   "deger": "7200",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:08:56",
+   "kod": "countdown_1",
+   "deger": "7170",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:08:57",
+   "kod": "cur_power",
+   "deger": 1073.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:09:26",
+   "kod": "countdown_1",
+   "deger": "7140",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:09:56",
+   "kod": "countdown_1",
+   "deger": "7110",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:10:26",
+   "kod": "countdown_1",
+   "deger": "7080",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:10:56",
+   "kod": "countdown_1",
+   "deger": "7050",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:11:26",
+   "kod": "countdown_1",
+   "deger": "7020",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:11:56",
+   "kod": "countdown_1",
+   "deger": "6990",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:12:26",
+   "kod": "countdown_1",
+   "deger": "6960",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:12:56",
+   "kod": "countdown_1",
+   "deger": "6930",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:13:26",
+   "kod": "countdown_1",
+   "deger": "6900",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:13:56",
+   "kod": "countdown_1",
+   "deger": "6870",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:14:26",
+   "kod": "countdown_1",
+   "deger": "6840",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:14:56",
+   "kod": "countdown_1",
+   "deger": "6810",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:15:26",
+   "kod": "countdown_1",
+   "deger": "6780",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:15:56",
+   "kod": "countdown_1",
+   "deger": "6750",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:16:09",
+   "kod": "add_ele",
+   "deger": 0.177,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:16:26",
+   "kod": "countdown_1",
+   "deger": "6720",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:16:56",
+   "kod": "countdown_1",
+   "deger": "6690",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:17:26",
+   "kod": "countdown_1",
+   "deger": "6660",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:17:56",
+   "kod": "countdown_1",
+   "deger": "6630",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:18:26",
+   "kod": "countdown_1",
+   "deger": "6600",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:18:56",
+   "kod": "countdown_1",
+   "deger": "6570",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:19:25",
+   "kod": "countdown_1",
+   "deger": "6540",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:19:56",
+   "kod": "countdown_1",
+   "deger": "6510",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:20:26",
+   "kod": "countdown_1",
+   "deger": "6480",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:20:56",
+   "kod": "countdown_1",
+   "deger": "6450",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:21:26",
+   "kod": "countdown_1",
+   "deger": "6420",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:21:56",
+   "kod": "countdown_1",
+   "deger": "6390",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:22:26",
+   "kod": "countdown_1",
+   "deger": "6360",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:22:56",
+   "kod": "countdown_1",
+   "deger": "6330",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:23:26",
+   "kod": "countdown_1",
+   "deger": "6300",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:23:56",
+   "kod": "countdown_1",
+   "deger": "6270",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:24:26",
+   "kod": "countdown_1",
+   "deger": "6240",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:24:56",
+   "kod": "countdown_1",
+   "deger": "6210",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:25:26",
+   "kod": "countdown_1",
+   "deger": "6180",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:25:56",
+   "kod": "countdown_1",
+   "deger": "6150",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:26:10",
+   "kod": "add_ele",
+   "deger": 0.18,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:26:26",
+   "kod": "countdown_1",
+   "deger": "6120",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:26:56",
+   "kod": "countdown_1",
+   "deger": "6090",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:27:26",
+   "kod": "countdown_1",
+   "deger": "6060",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:27:56",
+   "kod": "countdown_1",
+   "deger": "6030",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:28:26",
+   "kod": "countdown_1",
+   "deger": "6000",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:28:56",
+   "kod": "countdown_1",
+   "deger": "5970",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:29:26",
+   "kod": "countdown_1",
+   "deger": "5940",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:29:56",
+   "kod": "countdown_1",
+   "deger": "5910",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:30:26",
+   "kod": "countdown_1",
+   "deger": "5880",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:30:56",
+   "kod": "countdown_1",
+   "deger": "5850",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:31:26",
+   "kod": "countdown_1",
+   "deger": "5820",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:31:56",
+   "kod": "countdown_1",
+   "deger": "5790",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:32:26",
+   "kod": "countdown_1",
+   "deger": "5760",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:32:56",
+   "kod": "countdown_1",
+   "deger": "5730",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:33:26",
+   "kod": "countdown_1",
+   "deger": "5700",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:33:56",
+   "kod": "countdown_1",
+   "deger": "5670",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:34:26",
+   "kod": "countdown_1",
+   "deger": "5640",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:34:56",
+   "kod": "countdown_1",
+   "deger": "5610",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:35:26",
+   "kod": "countdown_1",
+   "deger": "5580",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:35:56",
+   "kod": "countdown_1",
+   "deger": "5550",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:36:12",
+   "kod": "add_ele",
+   "deger": 0.179,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:36:26",
+   "kod": "countdown_1",
+   "deger": "5520",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:36:56",
+   "kod": "countdown_1",
+   "deger": "5490",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:37:26",
+   "kod": "countdown_1",
+   "deger": "5460",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:37:56",
+   "kod": "countdown_1",
+   "deger": "5430",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:38:26",
+   "kod": "countdown_1",
+   "deger": "5400",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:38:42",
+   "kod": "cur_power",
+   "deger": 0.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:38:56",
+   "kod": "countdown_1",
+   "deger": "5370",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:39:26",
+   "kod": "countdown_1",
+   "deger": "5340",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:39:56",
+   "kod": "countdown_1",
+   "deger": "5310",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:40:26",
+   "kod": "countdown_1",
+   "deger": "5280",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:40:56",
+   "kod": "countdown_1",
+   "deger": "5250",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:41:27",
+   "kod": "countdown_1",
+   "deger": "5220",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:41:56",
+   "kod": "countdown_1",
+   "deger": "5190",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:42:26",
+   "kod": "countdown_1",
+   "deger": "5160",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:42:56",
+   "kod": "countdown_1",
+   "deger": "5130",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:43:26",
+   "kod": "countdown_1",
+   "deger": "5100",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:43:56",
+   "kod": "countdown_1",
+   "deger": "5070",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:44:26",
+   "kod": "countdown_1",
+   "deger": "5040",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:44:56",
+   "kod": "countdown_1",
+   "deger": "5010",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:45:26",
+   "kod": "countdown_1",
+   "deger": "4980",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:45:54",
+   "kod": "cur_power",
+   "deger": 1076.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:45:56",
+   "kod": "countdown_1",
+   "deger": "4950",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:46:26",
+   "kod": "countdown_1",
+   "deger": "4920",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:46:56",
+   "kod": "countdown_1",
+   "deger": "4890",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:47:26",
+   "kod": "countdown_1",
+   "deger": "4860",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:47:56",
+   "kod": "countdown_1",
+   "deger": "4830",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:48:26",
+   "kod": "countdown_1",
+   "deger": "4800",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:48:30",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:48:56",
+   "kod": "countdown_1",
+   "deger": "4770",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:49:26",
+   "kod": "countdown_1",
+   "deger": "4740",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:49:56",
+   "kod": "countdown_1",
+   "deger": "4710",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:50:26",
+   "kod": "countdown_1",
+   "deger": "4680",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:50:56",
+   "kod": "countdown_1",
+   "deger": "4650",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:51:26",
+   "kod": "countdown_1",
+   "deger": "4620",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:51:56",
+   "kod": "countdown_1",
+   "deger": "4590",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:52:26",
+   "kod": "countdown_1",
+   "deger": "4560",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:52:57",
+   "kod": "countdown_1",
+   "deger": "4530",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:53:26",
+   "kod": "countdown_1",
+   "deger": "4500",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:53:56",
+   "kod": "countdown_1",
+   "deger": "4470",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:54:26",
+   "kod": "countdown_1",
+   "deger": "4440",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:54:56",
+   "kod": "countdown_1",
+   "deger": "4410",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:55:26",
+   "kod": "countdown_1",
+   "deger": "4380",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:55:56",
+   "kod": "countdown_1",
+   "deger": "4350",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:56:26",
+   "kod": "countdown_1",
+   "deger": "4320",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:56:56",
+   "kod": "countdown_1",
+   "deger": "4290",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:57:26",
+   "kod": "countdown_1",
+   "deger": "4260",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:57:56",
+   "kod": "countdown_1",
+   "deger": "4230",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:58:27",
+   "kod": "countdown_1",
+   "deger": "4200",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:58:31",
+   "kod": "add_ele",
+   "deger": 0.179,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:58:56",
+   "kod": "countdown_1",
+   "deger": "4170",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:59:26",
+   "kod": "countdown_1",
+   "deger": "4140",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 10:59:56",
+   "kod": "countdown_1",
+   "deger": "4110",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:00:26",
+   "kod": "countdown_1",
+   "deger": "4080",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:00:26",
+   "kod": "cur_power",
+   "deger": 0.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:00:56",
+   "kod": "countdown_1",
+   "deger": "4050",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:01:26",
+   "kod": "countdown_1",
+   "deger": "4020",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:01:56",
+   "kod": "countdown_1",
+   "deger": "3990",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:02:26",
+   "kod": "countdown_1",
+   "deger": "3960",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:02:56",
+   "kod": "countdown_1",
+   "deger": "3930",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:03:26",
+   "kod": "countdown_1",
+   "deger": "3900",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:03:56",
+   "kod": "countdown_1",
+   "deger": "3870",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:04:26",
+   "kod": "countdown_1",
+   "deger": "3840",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:04:57",
+   "kod": "countdown_1",
+   "deger": "3810",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:05:26",
+   "kod": "countdown_1",
+   "deger": "3780",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:05:56",
+   "kod": "countdown_1",
+   "deger": "3750",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:06:26",
+   "kod": "countdown_1",
+   "deger": "3720",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:06:56",
+   "kod": "countdown_1",
+   "deger": "3690",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:07:26",
+   "kod": "countdown_1",
+   "deger": "3660",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:07:56",
+   "kod": "countdown_1",
+   "deger": "3630",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:08:12",
+   "kod": "cur_power",
+   "deger": 1083.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:08:26",
+   "kod": "countdown_1",
+   "deger": "3600",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:08:56",
+   "kod": "countdown_1",
+   "deger": "3570",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:09:26",
+   "kod": "countdown_1",
+   "deger": "3540",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:09:56",
+   "kod": "countdown_1",
+   "deger": "3510",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:10:27",
+   "kod": "countdown_1",
+   "deger": "3480",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:10:57",
+   "kod": "countdown_1",
+   "deger": "3450",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:11:20",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:11:26",
+   "kod": "countdown_1",
+   "deger": "3420",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:11:56",
+   "kod": "countdown_1",
+   "deger": "3390",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:12:26",
+   "kod": "countdown_1",
+   "deger": "3360",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:12:56",
+   "kod": "countdown_1",
+   "deger": "3330",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:13:26",
+   "kod": "countdown_1",
+   "deger": "3300",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:13:56",
+   "kod": "countdown_1",
+   "deger": "3270",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:14:26",
+   "kod": "countdown_1",
+   "deger": "3240",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:14:56",
+   "kod": "countdown_1",
+   "deger": "3210",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:15:26",
+   "kod": "countdown_1",
+   "deger": "3180",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:15:57",
+   "kod": "countdown_1",
+   "deger": "3150",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:16:27",
+   "kod": "countdown_1",
+   "deger": "3120",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:16:56",
+   "kod": "countdown_1",
+   "deger": "3090",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:17:26",
+   "kod": "countdown_1",
+   "deger": "3060",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:17:56",
+   "kod": "countdown_1",
+   "deger": "3030",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:18:26",
+   "kod": "countdown_1",
+   "deger": "3000",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:18:56",
+   "kod": "countdown_1",
+   "deger": "2970",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:19:26",
+   "kod": "countdown_1",
+   "deger": "2940",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:19:56",
+   "kod": "countdown_1",
+   "deger": "2910",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:20:02",
+   "kod": "cur_power",
+   "deger": 0.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:20:26",
+   "kod": "countdown_1",
+   "deger": "2880",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:20:56",
+   "kod": "countdown_1",
+   "deger": "2850",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:21:21",
+   "kod": "add_ele",
+   "deger": 0.157,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:21:27",
+   "kod": "countdown_1",
+   "deger": "2820",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:21:57",
+   "kod": "countdown_1",
+   "deger": "2790",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:22:26",
+   "kod": "countdown_1",
+   "deger": "2760",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:22:56",
+   "kod": "countdown_1",
+   "deger": "2730",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:23:26",
+   "kod": "countdown_1",
+   "deger": "2700",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:23:56",
+   "kod": "countdown_1",
+   "deger": "2670",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:24:26",
+   "kod": "countdown_1",
+   "deger": "2640",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:24:56",
+   "kod": "countdown_1",
+   "deger": "2610",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:25:26",
+   "kod": "countdown_1",
+   "deger": "2580",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:25:56",
+   "kod": "countdown_1",
+   "deger": "2550",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:26:26",
+   "kod": "countdown_1",
+   "deger": "2520",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:26:56",
+   "kod": "countdown_1",
+   "deger": "2490",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:27:27",
+   "kod": "countdown_1",
+   "deger": "2460",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:27:57",
+   "kod": "countdown_1",
+   "deger": "2430",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:28:10",
+   "kod": "cur_power",
+   "deger": 1098.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:28:26",
+   "kod": "countdown_1",
+   "deger": "2400",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:28:56",
+   "kod": "countdown_1",
+   "deger": "2370",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:29:26",
+   "kod": "countdown_1",
+   "deger": "2340",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:29:56",
+   "kod": "countdown_1",
+   "deger": "2310",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:30:26",
+   "kod": "countdown_1",
+   "deger": "2280",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:30:56",
+   "kod": "countdown_1",
+   "deger": "2250",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:31:26",
+   "kod": "countdown_1",
+   "deger": "2220",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:31:56",
+   "kod": "countdown_1",
+   "deger": "2190",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:32:26",
+   "kod": "countdown_1",
+   "deger": "2160",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:32:57",
+   "kod": "countdown_1",
+   "deger": "2130",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:33:09",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:33:27",
+   "kod": "countdown_1",
+   "deger": "2100",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:33:57",
+   "kod": "countdown_1",
+   "deger": "2070",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:34:26",
+   "kod": "countdown_1",
+   "deger": "2040",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:34:56",
+   "kod": "countdown_1",
+   "deger": "2010",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:35:26",
+   "kod": "countdown_1",
+   "deger": "1980",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:35:56",
+   "kod": "countdown_1",
+   "deger": "1950",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:36:26",
+   "kod": "countdown_1",
+   "deger": "1920",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:36:56",
+   "kod": "countdown_1",
+   "deger": "1890",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:37:26",
+   "kod": "countdown_1",
+   "deger": "1860",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:37:56",
+   "kod": "countdown_1",
+   "deger": "1830",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:38:26",
+   "kod": "countdown_1",
+   "deger": "1800",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:38:57",
+   "kod": "countdown_1",
+   "deger": "1770",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:39:07",
+   "kod": "cur_power",
+   "deger": 0.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:39:27",
+   "kod": "countdown_1",
+   "deger": "1740",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:39:56",
+   "kod": "countdown_1",
+   "deger": "1710",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:40:26",
+   "kod": "countdown_1",
+   "deger": "1680",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:40:56",
+   "kod": "countdown_1",
+   "deger": "1650",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:41:26",
+   "kod": "countdown_1",
+   "deger": "1620",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:41:56",
+   "kod": "countdown_1",
+   "deger": "1590",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:42:26",
+   "kod": "countdown_1",
+   "deger": "1560",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:42:56",
+   "kod": "countdown_1",
+   "deger": "1530",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:43:11",
+   "kod": "add_ele",
+   "deger": 0.108,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:43:26",
+   "kod": "countdown_1",
+   "deger": "1500",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:43:56",
+   "kod": "countdown_1",
+   "deger": "1470",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:44:27",
+   "kod": "countdown_1",
+   "deger": "1440",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:44:57",
+   "kod": "countdown_1",
+   "deger": "1410",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:45:26",
+   "kod": "countdown_1",
+   "deger": "1381",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:45:56",
+   "kod": "countdown_1",
+   "deger": "1350",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:46:26",
+   "kod": "countdown_1",
+   "deger": "1320",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:46:56",
+   "kod": "countdown_1",
+   "deger": "1290",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:47:26",
+   "kod": "countdown_1",
+   "deger": "1260",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:47:40",
+   "kod": "cur_power",
+   "deger": 1096.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:47:56",
+   "kod": "countdown_1",
+   "deger": "1230",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:48:26",
+   "kod": "countdown_1",
+   "deger": "1200",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:48:56",
+   "kod": "countdown_1",
+   "deger": "1170",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:49:26",
+   "kod": "countdown_1",
+   "deger": "1140",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:49:57",
+   "kod": "countdown_1",
+   "deger": "1110",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:50:27",
+   "kod": "countdown_1",
+   "deger": "1080",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:50:57",
+   "kod": "countdown_1",
+   "deger": "1050",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:51:26",
+   "kod": "countdown_1",
+   "deger": "1020",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:51:56",
+   "kod": "countdown_1",
+   "deger": "990",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:52:26",
+   "kod": "countdown_1",
+   "deger": "960",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:52:56",
+   "kod": "countdown_1",
+   "deger": "930",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:53:12",
+   "kod": "add_ele",
+   "deger": 0.111,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:53:26",
+   "kod": "countdown_1",
+   "deger": "900",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:53:56",
+   "kod": "countdown_1",
+   "deger": "870",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:54:26",
+   "kod": "countdown_1",
+   "deger": "840",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:54:56",
+   "kod": "countdown_1",
+   "deger": "810",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:55:27",
+   "kod": "countdown_1",
+   "deger": "780",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:55:57",
+   "kod": "countdown_1",
+   "deger": "750",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:56:27",
+   "kod": "countdown_1",
+   "deger": "720",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:56:57",
+   "kod": "countdown_1",
+   "deger": "690",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:57:25",
+   "kod": "cur_power",
+   "deger": 0.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:57:26",
+   "kod": "countdown_1",
+   "deger": "660",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:57:56",
+   "kod": "countdown_1",
+   "deger": "630",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:58:26",
+   "kod": "countdown_1",
+   "deger": "600",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:58:56",
+   "kod": "countdown_1",
+   "deger": "570",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:59:26",
+   "kod": "countdown_1",
+   "deger": "540",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 11:59:56",
+   "kod": "countdown_1",
+   "deger": "510",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:00:26",
+   "kod": "countdown_1",
+   "deger": "480",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:00:56",
+   "kod": "countdown_1",
+   "deger": "450",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:01:27",
+   "kod": "countdown_1",
+   "deger": "420",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:01:57",
+   "kod": "countdown_1",
+   "deger": "390",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:02:27",
+   "kod": "countdown_1",
+   "deger": "360",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:02:57",
+   "kod": "countdown_1",
+   "deger": "330",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:03:26",
+   "kod": "countdown_1",
+   "deger": "300",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:03:56",
+   "kod": "countdown_1",
+   "deger": "270",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:04:26",
+   "kod": "countdown_1",
+   "deger": "240",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:04:56",
+   "kod": "countdown_1",
+   "deger": "210",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:05:26",
+   "kod": "countdown_1",
+   "deger": "180",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:05:56",
+   "kod": "countdown_1",
+   "deger": "150",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:06:00",
+   "kod": "cur_power",
+   "deger": 1100.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:06:26",
+   "kod": "countdown_1",
+   "deger": "120",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:06:43",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:06:56",
+   "kod": "countdown_1",
+   "deger": "90",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:07:27",
+   "kod": "countdown_1",
+   "deger": "60",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:07:57",
+   "kod": "countdown_1",
+   "deger": "30",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:08:27",
+   "kod": "switch_1",
+   "deger": "false",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:08:27",
+   "kod": "countdown_1",
+   "deger": "0",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:08:29",
+   "kod": "cur_power",
+   "deger": 0.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-01 12:36:48",
+   "kod": "add_ele",
+   "deger": 0.032,
    "kaynak": "1",
    "id": 7
   }
