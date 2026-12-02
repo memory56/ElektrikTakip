@@ -161,6 +161,15 @@
     "kaynak": "xml-otomatik"
    },
    "mesaj": "2026-11 faturası eklendi: 139.7 kWh, 990 TL"
+  },
+  {
+   "id": "2026-12-02-klima1-guc",
+   "tip": "cihazAlan",
+   "cihaz": "Klima 1",
+   "alan": "guc",
+   "deger": 600,
+   "kaynak": "olculen",
+   "mesaj": "Klima 1 gücü ölçüme göre 600 W yapıldı (test: 24 °C ısıtma, ~555 W)"
   }
  ]
 }

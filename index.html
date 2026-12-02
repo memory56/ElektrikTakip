@@ -1382,6 +1382,13 @@ function guncellemeUygula(){
         const mevcut = (await db.ref(`${ROOT}/faturalar/${op.kayit.donem}`).once('value')).val();
         if(!mevcut || op.uzerineYaz) await db.ref(`${ROOT}/faturalar/${op.kayit.donem}`).set(op.kayit);
       }
+      if(op.tip==='cihazAlan' && op.cihaz && op.alan){
+        const cs = (await db.ref(`${ROOT}/cihazlar`).once('value')).val() || {};
+        const norm=x=>String(x||'').trim().toLocaleLowerCase('tr');
+        const key = Object.keys(cs).find(k=>norm(cs[k].ad)===norm(op.cihaz)) || Object.keys(cs).find(k=>norm(cs[k].ad).startsWith(norm(op.cihaz)));
+        if(key){ await db.ref(`${ROOT}/cihazlar/${key}/${op.alan}`).set(op.deger); if(op.kaynak) await db.ref(`${ROOT}/cihazlar/${key}/kaynak`).set(op.kaynak); }
+        else { console.warn('cihaz bulunamadı', op.cihaz); continue; }
+      }
       if(op.tip==='butce'){
         await db.ref(`${ROOT}/ayarlar/butce/${op.yil}`).set({kis:+op.kis, ara:+op.ara, yaz:+op.yaz});
       }
