@@ -63,6 +63,7 @@
   .klt .kr input{width:46px;padding:2px 4px;font-size:.8rem;text-align:right}
   .klt .kr input:not(:placeholder-shown){color:var(--accent);font-weight:600}
   .kll{border-collapse:collapse;width:auto}
+  .kll-cok{display:flex;gap:12px;align-items:flex-start} .kll-cok .table-scroll{flex:0 0 auto} .kll-cok .kll tbody tr:first-child td{border-top:none}
   .kll th,.kll td{padding:3px 6px;border-bottom:1px solid var(--border);text-align:center;font-size:.8rem;white-space:nowrap}
   .kll thead th{position:sticky;top:0;background:var(--panel);z-index:2;max-width:110px;white-space:normal;vertical-align:bottom}
   .kll tr.top td{font-weight:600;background:rgba(255,255,255,.04)}
@@ -1192,6 +1193,7 @@ function klPlanSaat(c, mi){ const v=(c.planSaat||{})[mi]; if(v!=null && v!=='') 
 function ihtiyacKeys(){ return Object.keys(cihazlar).filter(k=>cihazlar[k].ihtiyac).sort((a,b)=>(cihazlar[a].sira??0)-(cihazlar[b].sira??0)); }
 let klAy=null;
 function klKisa(ad){ return String(ad||'').split(/[\s–-]+/).filter(Boolean).slice(0,2).join(' '); }
+let _klRz; window.addEventListener('resize',()=>{ clearTimeout(_klRz); _klRz=setTimeout(()=>{ const a=document.activeElement; if(a&&a.closest&&a.closest('#p-kullanim')&&a.tagName==='INPUT') return; try{ if($('kl-gorunum')&&$('kl-gorunum').value==='liste') renderKullanim(); }catch(e){} },250); });
 function renderKullanim(){
   if(!$('kl-takvim')) return;
   const bugun=todayN();
@@ -1222,17 +1224,28 @@ function renderKullanim(){
     if(gorunum==='liste'){
       // Excel "Detay" sayfası gibi: satır = gün, sütun = cihaz, hücre = saat
       const gunAd=['Paz','Pzt','Sal','Çar','Per','Cum','Cmt'];
-      let satirlar='';
+      const satirArr=[];
       for(let d=1; d<=gun; d++){
         const n=ilk+d-1, ds=n2d(n), g=kullanim[ds]||{}, yk=yoklukGunu(n)!==null, hg=new Date(Date.UTC(y,mi,d)).getUTCDay();
-        satirlar+=`<tr class="${n===bugun?'bugun':''} ${yk?'yok':''} ${hg===1&&d>1?'hs':''}"><td class="d">${gunAd[hg]} ${String(d).padStart(2,'0')}.${String(m).padStart(2,'0')}${yk?' · yok':''}</td>${ks.map(k=>{ const v=g[k]; const pl=klPlanSaat(cihazlar[k],mi);
-          return `<td><input type="text" inputmode="decimal" data-kd="${ds}" data-kk="${k}" value="${v!=null&&v!==''?String(v).replace('.',','):''}" placeholder="${yk?'0':fmt(pl,1).replace(/,0$/,'')}"></td>`; }).join('')}<td data-kwh="${ds}">${gunKwh[ds]}</td></tr>`;
+        satirArr.push(`<tr class="${n===bugun?'bugun':''} ${yk?'yok':''} ${hg===1&&d>1?'hs':''}"><td class="d">${gunAd[hg]} ${String(d).padStart(2,'0')}.${String(m).padStart(2,'0')}${yk?' · yok':''}</td>${ks.map(k=>{ const v=g[k]; const pl=klPlanSaat(cihazlar[k],mi);
+          return `<td><input type="text" inputmode="decimal" data-kd="${ds}" data-kk="${k}" value="${v!=null&&v!==''?String(v).replace('.',','):''}" placeholder="${yk?'0':fmt(pl,1).replace(/,0$/,'')}"></td>`; }).join('')}<td data-kwh="${ds}">${gunKwh[ds]}</td></tr>`);
       }
       const top=`<tr class="top"><td class="d">Toplam (saat)</td>${ks.map(k=>`<td>${fmt(saatTop[k]||0,1)}</td>`).join('')}<td>${fmt(ayKwh,1)} kWh</td></tr>
         <tr class="top"><td class="d">kWh: ilk saat / sonra</td>${ks.map(k=>{ const c=cihazlar[k]; return `<td class="hint">${+c.ilkSaatKwh>0? fmt(+c.ilkSaatKwh,2)+' / ':''}${fmt(saatKwh(c),2)}</td>`; }).join('')}<td></td></tr>`;
       if(yaziyor) document.querySelectorAll('#kl-takvim [data-kwh]').forEach(el=>{ if(gunKwh[el.dataset.kwh]) el.textContent=gunKwh[el.dataset.kwh]; });
-      else $('kl-takvim').innerHTML = ks.length? `<div class="table-scroll" style="max-height:70vh"><table class="kll"><thead><tr><th class="d" style="left:0;z-index:3">Tarih</th>${ks.map(k=>`<th title="${esc(cihazlar[k].ad)}">${esc(klKisa(cihazlar[k].ad))}${cihazlar[k].ihtiyac?'':' <span class="hint">(sürekli)</span>'}</th>`).join('')}<th>kWh</th></tr>${top}</thead><tbody>${satirlar}</tbody></table></div>`
-        : '<p class="hint">Listelenecek cihaz yok. Cihazlar sekmesinde prize bağlı olmayan bir cihazın Kullanım sütununu "Ara sıra" yapın.</p>';
+      else if(ks.length){
+        // Yatay ekranda günleri 2-3 sütuna böl (genişlik yeterse)
+        const bas=`<tr><th class="d" style="left:0;z-index:3">Tarih</th>${ks.map(k=>`<th title="${esc(cihazlar[k].ad)}">${esc(klKisa(cihazlar[k].ad))}${cihazlar[k].ihtiyac?'':' <span class="hint">(sürekli)</span>'}</th>`).join('')}<th>kWh</th></tr>`;
+        const tabloW = 110 + ks.length*74 + 95, alanW = $('kl-takvim').clientWidth || window.innerWidth;
+        const N = Math.max(1, Math.min(3, Math.floor((alanW+12)/(tabloW+12))));
+        if(N===1) $('kl-takvim').innerHTML = `<div class="table-scroll" style="max-height:70vh"><table class="kll"><thead>${bas}${top}</thead><tbody>${satirArr.join('')}</tbody></table></div>`;
+        else {
+          const per=Math.ceil(gun/N); let parca='';
+          for(let i=0;i<N;i++) parca+=`<div class="table-scroll"><table class="kll"><thead>${bas}</thead><tbody>${satirArr.slice(i*per,(i+1)*per).join('')}</tbody></table></div>`;
+          $('kl-takvim').innerHTML = `<div class="table-scroll" style="margin-bottom:8px"><table class="kll"><thead>${bas}</thead><tbody>${top}</tbody></table></div><div class="kll-cok">${parca}</div>`;
+        }
+      } else $('kl-takvim').innerHTML =
+        '<p class="hint">Listelenecek cihaz yok. Cihazlar sekmesinde prize bağlı olmayan bir cihazın Kullanım sütununu "Ara sıra" yapın.</p>';
     }
     else if(yaziyor) document.querySelectorAll('#kl-takvim [data-kwh]').forEach(el=>{ if(gunKwh[el.dataset.kwh]) el.textContent=gunKwh[el.dataset.kwh]; });
     else $('kl-takvim').innerHTML = ks.length? `<div class="klt">${h}</div>` : '<p class="hint">Cihazlar sekmesinde bir cihazın Kullanım sütununu "Ara sıra" yapın.</p>';
