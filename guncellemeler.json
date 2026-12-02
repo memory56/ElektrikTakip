@@ -170,6 +170,56 @@
    "deger": 600,
    "kaynak": "olculen",
    "mesaj": "Klima 1 gücü ölçüme göre 600 W yapıldı (test: 24 °C ısıtma, ~555 W)"
+  },
+  {
+   "id": "2026-12-02-kul-klima1",
+   "tip": "cihazAlanlar",
+   "cihaz": "Klima 1",
+   "alanlar": {
+    "ihtiyac": true,
+    "saatKwh": 0.55,
+    "planSaat": {
+     "11": 4,
+     "0": 4,
+     "1": 4,
+     "2": 4,
+     "3": 0.5
+    }
+   },
+   "mesaj": "Kullanım günlüğü: Klima 1 eklendi (0,55 kWh/saat; kış planı 4 sa/gün)"
+  },
+  {
+   "id": "2026-12-02-kul-hali",
+   "tip": "cihazAlanlar",
+   "cihaz": "Halı",
+   "alanlar": {
+    "ihtiyac": true,
+    "saatKwh": 0.65,
+    "planSaat": {
+     "0": 1,
+     "1": 1,
+     "2": 2,
+     "3": 0.5,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 0,
+     "8": 0,
+     "9": 0,
+     "10": 2,
+     "11": 2
+    }
+   },
+   "mesaj": "Kullanım günlüğü: Halı ısıtıcı eklendi (0,65 kWh/saat)"
+  },
+  {
+   "id": "2026-12-02-kul-ayak",
+   "tip": "cihazAlanlar",
+   "cihaz": "Ayak",
+   "alanlar": {
+    "ihtiyac": true
+   },
+   "mesaj": "Kullanım günlüğü: Ayak soba eklendi"
   }
  ]
 }
