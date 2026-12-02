@@ -49,6 +49,19 @@
     font-size:.88rem;font-weight:600;cursor:pointer;}
   nav.tabs button.on{background:var(--accent);color:#04121f;border-color:var(--accent);}
   .page{display:none;} .page.on{display:block;}
+  .klt{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:8px}
+  .klt .kh{font-size:.75rem;color:var(--muted);text-align:center;padding:2px 0}
+  .klt .kg{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:6px;min-height:80px;display:flex;flex-direction:column;gap:3px}
+  .klt .kg.bos{background:transparent;border:none}
+  .klt .kg.bugun{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+  .klt .kg.gecmis{opacity:.95} .klt .kg.gelecek{background:rgba(255,255,255,.02)}
+  .klt .kg.yok{background:rgba(120,120,120,.12)}
+  .klt .kgt{display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted)}
+  .klt .kgt b{color:var(--text)}
+  .klt .kr{display:flex;align-items:center;gap:4px;font-size:.72rem}
+  .klt .kr span{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--muted)}
+  .klt .kr input{width:46px;padding:2px 4px;font-size:.8rem;text-align:right}
+  .klt .kr input:not(:placeholder-shown){color:var(--accent);font-weight:600}
   .card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius);padding:16px;margin-bottom:16px;box-shadow:0 6px 24px rgba(0,0,0,.25);}
   .card h2{margin:0 0 12px;font-size:1.02rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
   .card h2 .badge{font-size:.7rem;background:var(--panel2);color:var(--muted);padding:2px 8px;border-radius:20px;font-weight:500;}
@@ -283,14 +296,11 @@
   <!-- ================= FATURALAR ================= -->
   <section class="page" id="p-kullanim">
     <div class="card">
-      <h2>Kullanım günlüğü <span class="badge">ihtiyaç halinde kullanılan cihazlar</span></h2>
-      <p class="hint">Klima, soba, halı ısıtıcı gibi her gün çalışmayan cihazlar için <b>o gün kaç saat çalıştığını</b> girin. İleri tarihler için girdiğiniz süreler plan olarak sayılır; gün gelince gerçek değerle değiştirirsiniz. Boş bırakılan günlerde aşağıdaki <b>aylık plan</b> kullanılır. Bir yıl sonunda gerçek kullanım alışkanlıklarınızdan tahmin yapılabilir. Hangi cihazların burada listeleneceğini <b>Cihazlar</b> sekmesindeki <b>Kullanım</b> sütunundan (Sürekli / Ara sıra) siz belirlersiniz.</p>
-      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));align-items:end">
-        <div class="field"><label>Tarih</label><input type="date" id="kl-tarih"></div>
-        <div id="kl-alanlar" style="display:contents"></div>
-        <div class="field"><button class="btn secondary" id="kl-save">Kaydet</button></div>
-      </div>
-      <div class="table-scroll" id="kl-liste" style="margin-top:12px"></div>
+      <h2>Kullanım takvimi <span class="badge">ara sıra kullanılan cihazlar · saat</span>
+        <span style="margin-left:auto;display:flex;gap:6px;align-items:center"><button class="icon-btn" id="kl-onceki" title="Önceki ay">‹</button><b id="kl-ay" style="min-width:110px;text-align:center"></b><button class="icon-btn" id="kl-sonraki" title="Sonraki ay">›</button><button class="btn secondary" id="kl-bugun" style="padding:4px 10px;font-size:.8rem">Bugün</button></span></h2>
+      <p class="hint">Her güne o gün cihazın <b>kaç saat çalıştığını</b> yazın (ör. 1,5). Geçmiş günler gerçek kullanım, ileri günler plan olarak sayılır. Boş kutularda soluk görünen sayı aylık plandır; boş bıraktığınız günlerde o kullanılır. Hangi cihazların burada listeleneceğini <b>Cihazlar</b> sekmesindeki <b>Kullanım</b> sütunundan (Sürekli / Ara sıra) belirlersiniz.</p>
+      <div id="kl-takvim"></div>
+      <p class="hint" id="kl-ozet" style="margin-top:8px"></p>
     </div>
     <div class="card">
       <h2>Aylık plan <span class="badge">saat/gün</span></h2>
@@ -1167,21 +1177,33 @@ $('en-save').addEventListener('click',()=>{
 // Cihazın o ay için planlanan günlük saati: aylık plan girilmişse o, yoksa cihaz planındaki değerden türetilir
 function klPlanSaat(c, mi){ const v=(c.planSaat||{})[mi]; if(v!=null && v!=='') return +v||0; const s=saatKwh(c); return s>0? cihazGunluk(c,mi)/s/(c.adet===undefined?1:+c.adet) : 0; }
 function ihtiyacKeys(){ return Object.keys(cihazlar).filter(k=>cihazlar[k].ihtiyac).sort((a,b)=>(cihazlar[a].sira??0)-(cihazlar[b].sira??0)); }
+let klAy=null;
+function klKisa(ad){ return String(ad||'').split(/[\s–-]+/).filter(Boolean).slice(0,2).join(' '); }
 function renderKullanim(){
-  if(!$('kl-alanlar')) return;
-  const ks=ihtiyacKeys(); const tarih=$('kl-tarih').value || n2d(todayN());
-  if(!$('kl-tarih').value) $('kl-tarih').value=tarih;
+  if(!$('kl-takvim')) return;
+  const ks=ihtiyacKeys(); const bugun=todayN();
+  if(!klAy) klAy=ymOf(bugun);
   const ae=document.activeElement, yaziyor = ae && ae.closest && ae.closest('#p-kullanim') && ae.tagName==='INPUT';
-  if(!yaziyor){
-    const g=kullanim[tarih]||{};
-    $('kl-alanlar').innerHTML = ks.map(k=>`<div class="field"><label>${esc(cihazlar[k].ad)} (saat)</label><input type="text" inputmode="decimal" data-kl="${k}" value="${g[k]!=null?String(g[k]).replace('.',','):''}" placeholder="plan: ${fmt(klPlanSaat(cihazlar[k], +tarih.slice(5,7)-1),1)}"></div>`).join('') || '<p class="hint">Aşağıdan cihaz ekleyin.</p>';
+  const [y,m]=klAy.split('-').map(Number); const mi=m-1;
+  $('kl-ay').textContent = `${AYLAR_UZUN[mi]} ${y}`;
+  const gun=dim(klAy), ilk=d2n(klAy+'-01'), haftaBas=(new Date(Date.UTC(y,mi,1)).getUTCDay()+6)%7; // Pzt=0
+  let ayKwh=0, ayGir=0; const saatTop={}, gunKwh={};
+  {
+    let h=['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'].map(d=>`<div class="kh">${d}</div>`).join('');
+    for(let i=0;i<haftaBas;i++) h+='<div class="kg bos"></div>';
+    for(let d=1; d<=gun; d++){
+      const n=ilk+d-1, ds=n2d(n), g=kullanim[ds]||{}; const yk=yoklukGunu(n)!==null;
+      let kwh=0;
+      const satir=ks.map(k=>{ const c=cihazlar[k]; const v=g[k]; const pl=klPlanSaat(c,mi); const sa=(v!=null&&v!=='')?+v:(yk?0:pl);
+        kwh += sa*saatKwh(c)*(c.adet===undefined?1:+c.adet); saatTop[k]=(saatTop[k]||0)+sa; if(v!=null&&v!=='') ayGir++;
+        return `<div class="kr"><span title="${esc(c.ad)}">${esc(klKisa(c.ad))}</span><input type="text" inputmode="decimal" data-kd="${ds}" data-kk="${k}" value="${v!=null&&v!==''?String(v).replace('.',','):''}" placeholder="${yk?'0':fmt(pl,1).replace(/,0$/,'')}"></div>`; }).join('');
+      ayKwh+=kwh; gunKwh[ds]=`${fmt(kwh,1)} kWh${yk?' · yok':''}`;
+      h+=`<div class="kg ${n===bugun?'bugun':''} ${n<bugun?'gecmis':'gelecek'} ${yk?'yok':''}"><div class="kgt"><b>${d}</b><span data-kwh="${ds}">${gunKwh[ds]}</span></div>${satir}</div>`;
+    }
+    if(yaziyor) document.querySelectorAll('#kl-takvim [data-kwh]').forEach(el=>{ if(gunKwh[el.dataset.kwh]) el.textContent=gunKwh[el.dataset.kwh]; });
+    else $('kl-takvim').innerHTML = ks.length? `<div class="klt">${h}</div>` : '<p class="hint">Cihazlar sekmesinde bir cihazın Kullanım sütununu "Ara sıra" yapın.</p>';
+    $('kl-ozet').innerHTML = ks.length? `${AYLAR_UZUN[mi]} toplamı (girilen + plan): ${ks.map(k=>`${esc(klKisa(cihazlar[k].ad))} <b>${fmt(saatTop[k]||0,1)} sa</b>`).join(' · ')} → <b>${fmt(ayKwh,1)} kWh</b> (~${fmt(ayKwh/gun,1)} kWh/gün). ${ayGir} gün girişi var.` : '';
   }
-  // liste: son 31 gün + gelecekteki girişler
-  const bugun=todayN(); const gunler=Object.keys(kullanim).filter(d=>d2n(d)>=bugun-31).sort().reverse();
-  $('kl-liste').innerHTML = gunler.length? `<table><thead><tr><th>Tarih</th>${ks.map(k=>`<th>${esc(cihazlar[k].ad)}</th>`).join('')}<th>kWh</th><th></th></tr></thead><tbody>${gunler.map(d=>{ const g=kullanim[d]||{}; let kwh=0;
-      const hucre=ks.map(k=>{ const h=g[k]; if(h==null) return '<td class="hint">—</td>'; const c=cihazlar[k]; kwh+=(+h)*saatKwh(c)*(c.adet===undefined?1:+c.adet); return `<td>${fmt(+h,1)} sa</td>`; }).join('');
-      return `<tr class="${d2n(d)>bugun?'hint':''}"><td>${trDate(d)}${d2n(d)>bugun?' <span class="badge">plan</span>':''}</td>${hucre}<td>${fmt(kwh,2)}</td><td><button class="icon-btn" title="Düzenle" onclick="klDuzenle('${d}')">✏️</button><button class="icon-btn" title="Sil" onclick="klSil('${d}')">🗑️</button></td></tr>`; }).join('')}</tbody></table>`
-    : '<p class="hint">Henüz giriş yok.</p>';
   // aylık plan: bu aydan itibaren 12 ay
   const ym0=ymOf(bugun);
   if(!yaziyor) $('kl-plan').innerHTML = ks.length? `<table><thead><tr><th>Cihaz</th>${[...Array(12)].map((_,i)=>{ const ym=ymAdd(ym0,i); return `<th>${AYLAR[+ym.slice(5,7)-1]} ${ym.slice(2,4)}</th>`; }).join('')}</tr></thead><tbody>${ks.map(k=>{ const c=cihazlar[k];
@@ -1194,17 +1216,13 @@ function renderKullanim(){
   const digerleri=Object.keys(cihazlar).filter(k=>!cihazlar[k].ihtiyac).sort((a,b)=>String(cihazlar[a].ad).localeCompare(String(cihazlar[b].ad),'tr'));
   $('kl-ekle-sec').innerHTML = digerleri.map(k=>`<option value="${k}">${esc(cihazlar[k].ad)}</option>`).join('');
 }
-window.klDuzenle = d=>{ $('kl-tarih').value=d; document.activeElement && document.activeElement.blur(); renderKullanim(); $('kl-tarih').scrollIntoView({block:'center',behavior:'smooth'}); };
-window.klSil = d=>{ if(confirm(`${trDate(d)} kaydı silinsin mi?`)) db.ref(`${ROOT}/kullanim/${d}`).remove(); };
 window.klCikar = k=>{ if(confirm(`${cihazlar[k].ad} günlükten çıkarılsın mı? (cihaz planda kalır)`)) db.ref(`${ROOT}/cihazlar/${k}/ihtiyac`).remove(); };
-$('kl-tarih').addEventListener('change',()=>{ document.activeElement.blur(); renderKullanim(); });
-$('kl-save').addEventListener('click',()=>{
-  const d=$('kl-tarih').value; if(!d){ toast('Tarih seçin.',true); return; }
-  const upd={}; document.querySelectorAll('#kl-alanlar [data-kl]').forEach(i=>{ const v=String(i.value).trim(); upd[i.dataset.kl] = v===''? null : sayi(v); });
-  db.ref(`${ROOT}/kullanim/${d}`).update(upd).then(()=>toast(`${trDate(d)} kaydedildi.`));
-});
+$('kl-onceki').addEventListener('click',()=>{ klAy=ymAdd(klAy,-1); renderKullanim(); });
+$('kl-sonraki').addEventListener('click',()=>{ klAy=ymAdd(klAy,1); renderKullanim(); });
+$('kl-bugun').addEventListener('click',()=>{ klAy=ymOf(todayN()); renderKullanim(); });
 document.addEventListener('change', e=>{
   const t=e.target; if(!t.dataset) return;
+  if(t.dataset.kd && t.dataset.kk){ const v=String(t.value).trim(); db.ref(`${ROOT}/kullanim/${t.dataset.kd}/${t.dataset.kk}`).set(v===''?null:sayi(v)); return; }
   if(t.dataset.klp){ const v=String(t.value).trim(); db.ref(`${ROOT}/cihazlar/${t.dataset.klp}/planSaat/${t.dataset.mi}`).set(v===''?null:sayi(v)); }
   if(t.dataset.kls){ const v=String(t.value).trim(); db.ref(`${ROOT}/cihazlar/${t.dataset.kls}/saatKwh`).set(v===''?null:sayi(v)); }
 });

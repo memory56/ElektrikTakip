@@ -1,4 +1,4 @@
-const CACHE_NAME = 'elektrik-takip-v32';
+const CACHE_NAME = 'elektrik-takip-v33';
 const SHELL = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', (e) => {
