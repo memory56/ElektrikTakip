@@ -284,7 +284,7 @@
   <section class="page" id="p-kullanim">
     <div class="card">
       <h2>Kullanım günlüğü <span class="badge">ihtiyaç halinde kullanılan cihazlar</span></h2>
-      <p class="hint">Klima, soba, halı ısıtıcı gibi her gün çalışmayan cihazlar için <b>o gün kaç saat çalıştığını</b> girin. İleri tarihler için girdiğiniz süreler plan olarak sayılır; gün gelince gerçek değerle değiştirirsiniz. Boş bırakılan günlerde aşağıdaki <b>aylık plan</b> kullanılır. Bir yıl sonunda gerçek kullanım alışkanlıklarınızdan tahmin yapılabilir.</p>
+      <p class="hint">Klima, soba, halı ısıtıcı gibi her gün çalışmayan cihazlar için <b>o gün kaç saat çalıştığını</b> girin. İleri tarihler için girdiğiniz süreler plan olarak sayılır; gün gelince gerçek değerle değiştirirsiniz. Boş bırakılan günlerde aşağıdaki <b>aylık plan</b> kullanılır. Bir yıl sonunda gerçek kullanım alışkanlıklarınızdan tahmin yapılabilir. Hangi cihazların burada listeleneceğini <b>Cihazlar</b> sekmesindeki <b>Kullanım</b> sütunundan (Sürekli / Ara sıra) siz belirlersiniz.</p>
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));align-items:end">
         <div class="field"><label>Tarih</label><input type="date" id="kl-tarih"></div>
         <div id="kl-alanlar" style="display:contents"></div>
@@ -954,8 +954,8 @@ window.addEventListener('scroll', floatGuncelle, {passive:true});
 window.addEventListener('resize', ()=>requestAnimationFrame(floatKur));
 function renderCihazTablo(){
   const mi = seciliAy();
-  $('dev-head').innerHTML = `<tr><th class="sticky">Cihaz</th><th>Ölçüm</th><th>Güç (W)</th><th>Adet</th><th>Gün/hafta</th><th>Kaynak</th><th>Ay değerleri</th>${AYLAR.map((a,i)=>`<th class="${hucreSinif(i,mi)}">${a}</th>`).join('')}<th>${AYLAR[mi]} kWh/ay</th><th></th></tr>
-    <tr class="tot"><th class="sticky lbl">Aylık toplam (kWh)<div style="font-weight:500;font-size:.68rem">altında: günlük ortalama</div></th><th colspan="6" class="lbl" data-tm="yil"></th>${AYLAR.map((a,i)=>`<th class="${hucreSinif(i,mi)}" data-tm="${i}"></th>`).join('')}<th data-tm="sec"></th><th></th></tr>`;
+  $('dev-head').innerHTML = `<tr><th class="sticky">Cihaz</th><th>Ölçüm</th><th title="Sürekli: her gün çalışır, cihaz planındaki değer kullanılır. Ara sıra: ihtiyaç halinde çalışır, süreleri Kullanım sekmesinden girilir.">Kullanım</th><th>Güç (W)</th><th>Adet</th><th>Gün/hafta</th><th>Kaynak</th><th>Ay değerleri</th>${AYLAR.map((a,i)=>`<th class="${hucreSinif(i,mi)}">${a}</th>`).join('')}<th>${AYLAR[mi]} kWh/ay</th><th></th></tr>
+    <tr class="tot"><th class="sticky lbl">Aylık toplam (kWh)<div style="font-weight:500;font-size:.68rem">altında: günlük ortalama</div></th><th colspan="7" class="lbl" data-tm="yil"></th>${AYLAR.map((a,i)=>`<th class="${hucreSinif(i,mi)}" data-tm="${i}"></th>`).join('')}<th data-tm="sec"></th><th></th></tr>`;
   const sirala = $('sira-sec').value==='tuketim'
     ? (a,b)=>(cihazGunluk(cihazlar[b],mi)-cihazGunluk(cihazlar[a],mi)) || ((cihazlar[a].sira??0)-(cihazlar[b].sira??0))
     : (a,b)=>(cihazlar[a].sira??0)-(cihazlar[b].sira??0);
@@ -963,6 +963,7 @@ function renderCihazTablo(){
   $('dev-body').innerHTML = keys.map(k=>{ const c=cihazlar[k];
     return `<tr data-k="${k}"><td class="sticky"><input type="text" class="name" data-f="ad" value="${esc(c.ad)}"></td>
       <td><select data-f="mod"><option value="saat" ${c.mod!=='kwh'?'selected':''}>W × saat</option><option value="kwh" ${c.mod==='kwh'?'selected':''}>kWh/gün</option></select></td>
+      <td><select data-f="ihtiyac" title="Sürekli: her gün çalışır. Ara sıra: ihtiyaç halinde; süreler Kullanım sekmesinden."><option value="" ${c.ihtiyac?'':'selected'}>Sürekli</option><option value="1" ${c.ihtiyac?'selected':''}>Ara sıra</option></select></td>
       <td>${c.priz && olcum && olcum.cihazlar && olcum.cihazlar[c.priz] && olcum.cihazlar[c.priz].guc
         ? `<input class="n" type="number" data-f="guc" value="${c.guc??''}" step="1" readonly style="color:var(--accent);font-weight:600" title="Prizden ölçülen çalışma gücü (son 7 gün) — otomatik güncellenir">`
         : `<input class="n" type="number" data-f="guc" value="${c.guc??''}" step="1">`}</td>
@@ -970,7 +971,10 @@ function renderCihazTablo(){
       <td><input class="m" type="number" data-f="gh" value="${c.gh??7}" step="1" min="0" max="7"></td>
       <td><select data-f="kaynak"><option value="olculen" ${c.kaynak==='olculen'?'selected':''}>Ölçülen</option><option value="tahmin" ${c.kaynak!=='olculen'?'selected':''}>Tahmin</option></select></td>
       <td class="unit-cell" style="color:var(--muted);font-size:.78rem">${c.mod==='kwh'?'kWh / gün':'saat / gün'}${c.priz?' · 🔌':''}</td>
-      ${AYLAR.map((a,i)=>`<td class="${hucreSinif(i,mi)}"><input class="m" type="text" inputmode="decimal" autocomplete="off" data-m="${i}" value="${String((c.aylik&&c.aylik[i])??0).replace('.',',')}"></td>`).join('')}
+      ${AYLAR.map((a,i)=>{ const ps = c.ihtiyac && c.planSaat && c.planSaat[i]!=null && c.planSaat[i]!=='' ? +c.planSaat[i] : null;
+        if(ps!==null){ const v = c.mod==='kwh' ? Math.round(ps*saatKwh(c)*100)/100 : ps;
+          return `<td class="${hucreSinif(i,mi)}"><input class="m" type="text" readonly value="${String(v).replace('.',',')}" style="color:var(--accent)" title="Ara sıra kullanılan cihaz: ${String(ps).replace('.',',')} saat/gün — Kullanım sekmesindeki aylık plandan"></td>`; }
+        return `<td class="${hucreSinif(i,mi)}"><input class="m" type="text" inputmode="decimal" autocomplete="off" data-m="${i}" value="${String((c.aylik&&c.aylik[i])??0).replace('.',',')}"></td>`; }).join('')}
       <td class="kwh-cell">${fmt(cihazGunluk(c,mi)*ayGun(mi),1)}</td>
       <td><button class="icon-btn" data-act="fill" title="Seçili ayın değerini tüm aylara kopyala">⇉</button><button class="icon-btn" data-act="del" title="Sil">🗑️</button></td></tr>`; }).join('');
   renderToplamSatiri();
@@ -981,6 +985,8 @@ function sayi(v){ const n=parseFloat(String(v??'').trim().replace(',','.')); ret
 function devDegisti(e){
   const tr = e.target.closest('tr'); if(!tr) return; const k=tr.dataset.k; const c=cihazlar[k]; if(!c) return;
   const f=e.target.dataset.f, m=e.target.dataset.m;
+  if (f==='ihtiyac'){ if(e.type==='input') return; if(e.target.value) c.ihtiyac=true; else delete c.ihtiyac;
+    clearTimeout(_devTimers[k]); db.ref(`${ROOT}/cihazlar/${k}/ihtiyac`).set(c.ihtiyac?true:null).then(()=>{ toast(`${c.ad}: ${c.ihtiyac?'ara sıra kullanılan cihaz (Kullanım sekmesi)':'sürekli kullanılan cihaz'}`); renderAll(); }); return; }
   if (f){ c[f] = (f==='ad'||f==='mod'||f==='kaynak') ? e.target.value : sayi(e.target.value); }
   else if (m!==undefined){ c.aylik = (c.aylik||Array(12).fill(0)).slice(); const yeni=sayi(e.target.value); if(c.aylik[+m]===yeni && e.type!=='input') return; c.aylik[+m] = yeni; }
   else return;
