@@ -1163,6 +1163,28 @@
     "saatKwh": 0.3
    },
    "mesaj": "Termosifon: ilk ısıtma 1,0, sıcak tutma 0,3 kWh/saat"
+  },
+  {
+   "id": "2026-12-02-havlupan-sifir",
+   "tip": "cihazAlanlar",
+   "cihaz": "Havlupan",
+   "alanlar": {
+    "aylik": {
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 0,
+     "8": 0,
+     "9": 0,
+     "10": 0,
+     "11": 0
+    }
+   },
+   "mesaj": "Havlupan kullanılmıyor: aylık plan değerleri 0 yapıldı"
   }
  ]
 }
