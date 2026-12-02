@@ -46,7 +46,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikZaman": "2026-12-02 09:05",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1886,
@@ -96,7 +96,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikZaman": "2026-12-02 09:05",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1855,
@@ -161,7 +161,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikZaman": "2026-12-02 09:05",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 45,
@@ -214,7 +214,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikZaman": "2026-12-02 09:05",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1846,
@@ -279,7 +279,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikZaman": "2026-12-02 09:05",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 93,
@@ -343,7 +343,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikZaman": "2026-12-02 09:05",
    "yontem": "cur_power",
    "guc": {
     "calismaW": 594,
@@ -407,8 +407,8 @@
    "ad": "6 - TV Çoklu Priz",
    "kategori": "cz",
    "online": true,
-   "anlikW": 68.8,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikW": 66.9,
+   "anlikZaman": "2026-12-02 09:05",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1486,
@@ -464,9 +464,9 @@
    },
    "ad": "8-Elektrikli Ocak",
    "kategori": "cz",
-   "online": false,
+   "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikZaman": "2026-12-02 09:05",
    "guc": {
     "calismaW": 1351,
     "maksW": 1994,
@@ -527,7 +527,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikZaman": "2026-12-02 09:05",
    "guc": {
     "calismaW": 44,
     "maksW": 90,
@@ -589,7 +589,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-02 08:53",
+   "anlikZaman": "2026-12-02 09:05",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1084,
@@ -600,5 +600,5 @@
    }
   }
  },
- "guncelleme": "2026-12-02 08:53"
+ "guncelleme": "2026-12-02 09:05"
 }
