@@ -319,7 +319,7 @@
     </div>
     <div class="card">
       <h2>Cihazlar ve saatlik tüketim</h2>
-      <p class="hint"><b>kWh/saat</b>: cihaz çalıştığı her saat için ortalama tüketim (ölçümden). Klima 1 ~0,55 (24 °C ısıtma testi), halı ısıtıcı ~0,65 (termostatlı; ilk saat 0,85, sonra 0,6).</p>
+      <p class="hint">Termostatlı cihazlar ilk saatte (ısınırken) daha çok, sonra daha az çeker. <b>İlk saat</b> ve <b>sonraki saatler</b> ayrı girilirse uzun kullanımlar doğru hesaplanır: 6 saat halı ısıtıcı = 0,85 + 5 × 0,6. İlk saat boşsa her saat aynı sayılır.</p>
       <div class="table-scroll" id="kl-cihazlar"></div>
       <div class="btn-row"><select id="kl-ekle-sec" style="width:auto"></select><button class="btn secondary" id="kl-ekle">Listeye ekle</button></div>
     </div>
@@ -530,10 +530,13 @@ function num(...v){ for(const x of v){ if(typeof x==='number' && !isNaN(x)) retu
 /* ======================= Tüketim modeli ======================= */
 // İhtiyaç halinde kullanılan cihazlar (c.ihtiyac): saat başı tüketim c.saatKwh (yoksa güç/1000), aylık plan c.planSaat[ay] (saat/gün)
 function saatKwh(c){ return +c.saatKwh>0 ? +c.saatKwh : (+c.guc||0)/1000; }
+// Termostatlı cihazlar: ilk saat (ısınma) ayrı, sonraki saatler daha düşük. c.ilkSaatKwh yoksa tek değer.
+function kwhSaat(c, h){ h=+h||0; if(h<=0) return 0; const s=saatKwh(c), i=+c.ilkSaatKwh>0? +c.ilkSaatKwh : s; return h<=1 ? h*i : i+(h-1)*s; }
+function saatKwhTers(c, e){ e=+e||0; if(e<=0) return 0; const s=saatKwh(c), i=+c.ilkSaatKwh>0? +c.ilkSaatKwh : s; if(!(i>0)) return 0; return e<=i ? e/i : 1+(s>0?(e-i)/s:0); }
 function cihazGunluk(c, mi){
   if(c.ihtiyac && c.planSaat && c.planSaat[mi]!=null && c.planSaat[mi]!==''){
     const adet = c.adet===undefined ? 1 : +c.adet;
-    return (+c.planSaat[mi]||0)*saatKwh(c)*adet;
+    return kwhSaat(c, c.planSaat[mi])*adet;
   }
   const v = +(c.aylik && c.aylik[mi]) || 0;
   const adet = c.adet===undefined ? 1 : +c.adet;
@@ -548,7 +551,7 @@ function yoklukGunu(n){ const y=ayarlar.yokluk||{}; for(const k in y){ const r=y
 function planDay(n){ const yk=yoklukGunu(n); if(yk!==null) return yk; const mi = +n2d(n).slice(5,7)-1; let t=planGunluk(mi);
   // Kullanım günlüğünde o gün için girilmiş süre varsa (gerçek ya da planlanan) cihazın aylık planı yerine o kullanılır
   const g = kullanim[n2d(n)];
-  if(g) for(const k in g){ const c=cihazlar[k]; if(!c) continue; const adet=c.adet===undefined?1:+c.adet; t += (+g[k]||0)*saatKwh(c)*adet - cihazGunluk(c,mi); }
+  if(g) for(const k in g){ const c=cihazlar[k]; if(!c) continue; const adet=c.adet===undefined?1:+c.adet; t += kwhSaat(c, g[k])*adet - cihazGunluk(c,mi); }
   return t; }
 
 // Gerçek günlük tüketim: önce takvim ayı sayaç verisi, yoksa fatura dönemi
@@ -992,7 +995,7 @@ function renderCihazTablo(){
       <td><select data-f="kaynak"><option value="olculen" ${c.kaynak==='olculen'?'selected':''}>Ölçülen</option><option value="tahmin" ${c.kaynak!=='olculen'?'selected':''}>Tahmin</option></select></td>
       <td class="unit-cell" style="color:var(--muted);font-size:.78rem">${c.mod==='kwh'?'kWh / gün':'saat / gün'}${c.priz?' · 🔌':''}</td>
       ${AYLAR.map((a,i)=>{ const ps = c.ihtiyac && c.planSaat && c.planSaat[i]!=null && c.planSaat[i]!=='' ? +c.planSaat[i] : null;
-        if(ps!==null){ const v = c.mod==='kwh' ? Math.round(ps*saatKwh(c)*100)/100 : ps;
+        if(ps!==null){ const v = c.mod==='kwh' ? Math.round(kwhSaat(c,ps)*100)/100 : ps;
           return `<td class="${hucreSinif(i,mi)}"><input class="m" type="text" readonly value="${String(v).replace('.',',')}" style="color:var(--accent)" title="Ara sıra kullanılan cihaz: ${String(ps).replace('.',',')} saat/gün — Kullanım sekmesindeki aylık plandan"></td>`; }
         return `<td class="${hucreSinif(i,mi)}"><input class="m" type="text" inputmode="decimal" autocomplete="off" data-m="${i}" value="${String((c.aylik&&c.aylik[i])??0).replace('.',',')}"></td>`; }).join('')}
       <td class="kwh-cell">${fmt(cihazGunluk(c,mi)*ayGun(mi),1)}</td>
@@ -1185,7 +1188,7 @@ $('en-save').addEventListener('click',()=>{
   $('en-saat').value=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0'); })();
 /* ======================= Kullanım günlüğü ======================= */
 // Cihazın o ay için planlanan günlük saati: aylık plan girilmişse o, yoksa cihaz planındaki değerden türetilir
-function klPlanSaat(c, mi){ const v=(c.planSaat||{})[mi]; if(v!=null && v!=='') return +v||0; const s=saatKwh(c); return s>0? cihazGunluk(c,mi)/s/(c.adet===undefined?1:+c.adet) : 0; }
+function klPlanSaat(c, mi){ const v=(c.planSaat||{})[mi]; if(v!=null && v!=='') return +v||0; return Math.round(saatKwhTers(c, cihazGunluk(c,mi)/(c.adet===undefined?1:+c.adet))*10)/10; }
 function ihtiyacKeys(){ return Object.keys(cihazlar).filter(k=>cihazlar[k].ihtiyac).sort((a,b)=>(cihazlar[a].sira??0)-(cihazlar[b].sira??0)); }
 let klAy=null;
 function klKisa(ad){ return String(ad||'').split(/[\s–-]+/).filter(Boolean).slice(0,2).join(' '); }
@@ -1211,7 +1214,7 @@ function renderKullanim(){
       const n=ilk+d-1, ds=n2d(n), g=kullanim[ds]||{}; const yk=yoklukGunu(n)!==null;
       let kwh=0;
       const satir=ks.map(k=>{ const c=cihazlar[k]; const v=g[k]; const pl=klPlanSaat(c,mi); const sa=(v!=null&&v!=='')?+v:(yk?0:pl);
-        kwh += sa*saatKwh(c)*(c.adet===undefined?1:+c.adet); saatTop[k]=(saatTop[k]||0)+sa; if(v!=null&&v!=='') ayGir++;
+        kwh += kwhSaat(c,sa)*(c.adet===undefined?1:+c.adet); saatTop[k]=(saatTop[k]||0)+sa; if(v!=null&&v!=='') ayGir++;
         return `<div class="kr"><span title="${esc(c.ad)}">${esc(klKisa(c.ad))}</span><input type="text" inputmode="decimal" data-kd="${ds}" data-kk="${k}" value="${v!=null&&v!==''?String(v).replace('.',','):''}" placeholder="${yk?'0':fmt(pl,1).replace(/,0$/,'')}"></div>`; }).join('');
       ayKwh+=kwh; gunKwh[ds]=`${fmt(kwh,1)} kWh${yk?' · yok':''}`;
       h+=`<div class="kg ${n===bugun?'bugun':''} ${n<bugun?'gecmis':'gelecek'} ${yk?'yok':''}"><div class="kgt"><b>${d}</b><span data-kwh="${ds}">${gunKwh[ds]}</span></div>${satir}</div>`;
@@ -1226,7 +1229,7 @@ function renderKullanim(){
           return `<td><input type="text" inputmode="decimal" data-kd="${ds}" data-kk="${k}" value="${v!=null&&v!==''?String(v).replace('.',','):''}" placeholder="${yk?'0':fmt(pl,1).replace(/,0$/,'')}"></td>`; }).join('')}<td data-kwh="${ds}">${gunKwh[ds]}</td></tr>`;
       }
       const top=`<tr class="top"><td class="d">Toplam (saat)</td>${ks.map(k=>`<td>${fmt(saatTop[k]||0,1)}</td>`).join('')}<td>${fmt(ayKwh,1)} kWh</td></tr>
-        <tr class="top"><td class="d">kWh/saat</td>${ks.map(k=>`<td class="hint">${fmt(saatKwh(cihazlar[k]),2)}</td>`).join('')}<td></td></tr>`;
+        <tr class="top"><td class="d">kWh: ilk saat / sonra</td>${ks.map(k=>{ const c=cihazlar[k]; return `<td class="hint">${+c.ilkSaatKwh>0? fmt(+c.ilkSaatKwh,2)+' / ':''}${fmt(saatKwh(c),2)}</td>`; }).join('')}<td></td></tr>`;
       if(yaziyor) document.querySelectorAll('#kl-takvim [data-kwh]').forEach(el=>{ if(gunKwh[el.dataset.kwh]) el.textContent=gunKwh[el.dataset.kwh]; });
       else $('kl-takvim').innerHTML = ks.length? `<div class="table-scroll" style="max-height:70vh"><table class="kll"><thead><tr><th class="d" style="left:0;z-index:3">Tarih</th>${ks.map(k=>`<th title="${esc(cihazlar[k].ad)}">${esc(klKisa(cihazlar[k].ad))}${cihazlar[k].ihtiyac?'':' <span class="hint">(sürekli)</span>'}</th>`).join('')}<th>kWh</th></tr>${top}</thead><tbody>${satirlar}</tbody></table></div>`
         : '<p class="hint">Listelenecek cihaz yok. Cihazlar sekmesinde prize bağlı olmayan bir cihazın Kullanım sütununu "Ara sıra" yapın.</p>';
@@ -1235,6 +1238,8 @@ function renderKullanim(){
     else $('kl-takvim').innerHTML = ks.length? `<div class="klt">${h}</div>` : '<p class="hint">Cihazlar sekmesinde bir cihazın Kullanım sütununu "Ara sıra" yapın.</p>';
     $('kl-ozet').innerHTML = ks.length? `${AYLAR_UZUN[mi]} toplamı (girilen + plan): ${ks.map(k=>`${esc(klKisa(cihazlar[k].ad))} <b>${fmt(saatTop[k]||0,1)} sa</b>`).join(' · ')} → <b>${fmt(ayKwh,1)} kWh</b> (~${fmt(ayKwh/gun,1)} kWh/gün). ${ayGir} gün girişi var.` : '';
   }
+  // aylık plan ve cihaz kartı: tüm ara sıra cihazlar (prizdekiler dahil)
+  { const ks=ihtiyacKeys();
   // aylık plan: bu aydan itibaren 12 ay
   const ym0=ymOf(bugun);
   if(!yaziyor) $('kl-plan').innerHTML = ks.length? `<table><thead><tr><th>Cihaz</th>${[...Array(12)].map((_,i)=>{ const ym=ymAdd(ym0,i); return `<th>${AYLAR[+ym.slice(5,7)-1]} ${ym.slice(2,4)}</th>`; }).join('')}</tr></thead><tbody>${ks.map(k=>{ const c=cihazlar[k];
@@ -1242,8 +1247,9 @@ function renderKullanim(){
       <tr><td class="hint">Isıtma/klima kWh/gün</td>${[...Array(12)].map((_,i)=>{ const mi=+ymAdd(ym0,i).slice(5,7)-1; let t=0; for(const k of ks) t+=cihazGunluk(cihazlar[k],mi); return `<td class="hint">${fmt(t,1)}</td>`; }).join('')}</tr></tbody></table>`
     : '';
   // cihazlar
-  if(!yaziyor) $('kl-cihazlar').innerHTML = ks.length? `<table><thead><tr><th>Cihaz</th><th>kWh/saat</th><th>Güç (W)</th><th></th></tr></thead><tbody>${ks.map(k=>{ const c=cihazlar[k];
-      return `<tr><td>${esc(c.ad)}</td><td><input type="text" inputmode="decimal" class="n" style="width:70px" data-kls="${k}" value="${c.saatKwh!=null?String(c.saatKwh).replace('.',','):''}" placeholder="${fmt((+c.guc||0)/1000,2)}"></td><td>${fmt0(+c.guc||0)}</td><td><button class="icon-btn" title="Listeden çıkar" onclick="klCikar('${k}')">✖</button></td></tr>`; }).join('')}</tbody></table>` : '';
+  if(!yaziyor) $('kl-cihazlar').innerHTML = ks.length? `<table><thead><tr><th>Cihaz</th><th title="Termostatlı cihazlarda ısınma saati (boşsa sonraki saatlerle aynı)">İlk saat kWh</th><th>Sonraki saatler kWh/saat</th><th>Güç (W)</th><th></th></tr></thead><tbody>${ks.map(k=>{ const c=cihazlar[k];
+      return `<tr><td>${esc(c.ad)}${c.priz?' 🔌':''}</td><td><input type="text" inputmode="decimal" class="n" style="width:70px" data-kli="${k}" value="${c.ilkSaatKwh!=null?String(c.ilkSaatKwh).replace('.',','):''}" placeholder="—"></td><td><input type="text" inputmode="decimal" class="n" style="width:70px" data-kls="${k}" value="${c.saatKwh!=null?String(c.saatKwh).replace('.',','):''}" placeholder="${fmt((+c.guc||0)/1000,2)}"></td><td>${fmt0(+c.guc||0)}</td><td><button class="icon-btn" title="Listeden çıkar" onclick="klCikar('${k}')">✖</button></td></tr>`; }).join('')}</tbody></table>` : '';
+  }
   const digerleri=Object.keys(cihazlar).filter(k=>!cihazlar[k].ihtiyac).sort((a,b)=>String(cihazlar[a].ad).localeCompare(String(cihazlar[b].ad),'tr'));
   $('kl-ekle-sec').innerHTML = digerleri.map(k=>`<option value="${k}">${esc(cihazlar[k].ad)}</option>`).join('');
 }
@@ -1258,6 +1264,7 @@ document.addEventListener('change', e=>{
   const t=e.target; if(!t.dataset) return;
   if(t.dataset.kd && t.dataset.kk){ const v=String(t.value).trim(); db.ref(`${ROOT}/kullanim/${t.dataset.kd}/${t.dataset.kk}`).set(v===''?null:sayi(v)); return; }
   if(t.dataset.klp){ const v=String(t.value).trim(); db.ref(`${ROOT}/cihazlar/${t.dataset.klp}/planSaat/${t.dataset.mi}`).set(v===''?null:sayi(v)); }
+  if(t.dataset.kli){ const v=String(t.value).trim(); db.ref(`${ROOT}/cihazlar/${t.dataset.kli}/ilkSaatKwh`).set(v===''?null:sayi(v)); }
   if(t.dataset.kls){ const v=String(t.value).trim(); db.ref(`${ROOT}/cihazlar/${t.dataset.kls}/saatKwh`).set(v===''?null:sayi(v)); }
 });
 $('kl-ekle').addEventListener('click',()=>{ const k=$('kl-ekle-sec').value; if(k) db.ref(`${ROOT}/cihazlar/${k}/ihtiyac`).set(true); });

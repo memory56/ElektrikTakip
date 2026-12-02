@@ -1133,6 +1133,36 @@
     }
    },
    "mesaj": "Excel'deki eski günlük kullanım süreleri (Ara 2022 – Eki 2025) Kullanım günlüğüne aktarıldı"
+  },
+  {
+   "id": "2026-12-02-ilksaat-hali",
+   "tip": "cihazAlanlar",
+   "cihaz": "Halı",
+   "alanlar": {
+    "ilkSaatKwh": 0.85,
+    "saatKwh": 0.6
+   },
+   "mesaj": "Halı ısıtıcı: ilk saat 0,85, sonraki saatler 0,6 kWh"
+  },
+  {
+   "id": "2026-12-02-ilksaat-klima1",
+   "tip": "cihazAlanlar",
+   "cihaz": "Klima 1",
+   "alanlar": {
+    "ilkSaatKwh": 0.6,
+    "saatKwh": 0.5
+   },
+   "mesaj": "Klima 1: ilk saat 0,6, sonraki saatler 0,5 kWh"
+  },
+  {
+   "id": "2026-12-02-ilksaat-termosifon",
+   "tip": "cihazAlanlar",
+   "cihaz": "Termosifon",
+   "alanlar": {
+    "ilkSaatKwh": 1.0,
+    "saatKwh": 0.3
+   },
+   "mesaj": "Termosifon: ilk ısıtma 1,0, sıcak tutma 0,3 kWh/saat"
   }
  ]
 }
