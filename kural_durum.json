@@ -1,11 +1,11 @@
 {
  "608610038caab5d7cb7e": {
-  "gun": "2026-12-05",
+  "gun": "2026-12-06",
   "ad": "Termosifon",
   "limit": 2.5,
-  "bugunKwh": 3.617,
+  "bugunKwh": 0.0,
   "acik": false,
-  "kontrol": "2026-12-05 15:45"
+  "kontrol": "2026-12-06 05:05"
  },
- "guncelleme": "2026-12-05 15:45"
+ "guncelleme": "2026-12-06 05:05"
 }
