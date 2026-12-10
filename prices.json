@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08",
+  "guncelleme": "2026-12-09",
   "kaynak": "EPİAŞ günlük bülten (Aylık PTF Ortalamaları tablosu)",
   "ptf": {
     "2023-01": 3431.49,
@@ -49,11 +49,11 @@
     "2026-09": 2742.43,
     "2026-10": 2925.47,
     "2026-11": 2850.88,
-    "2026-12": 3029.38
+    "2026-12": 3057.88
   },
   "ptfGunluk": {
-    "tarih": "2026-12-08",
-    "deger": 3419.64
+    "tarih": "2026-12-09",
+    "deger": 3225.35
   },
   "yekdem": {
     "2025-01": 362.79,
@@ -86,5 +86,5 @@
   "dagitimBedeli": 2.4249,
   "etvOrani": 0.05,
   "kdvOrani": 0.1,
-  "kaynakUrl": "https://www.epias.com.tr/wp-content/uploads/2026/12/epias-bulten-08.12.2026.pdf"
+  "kaynakUrl": "https://www.epias.com.tr/wp-content/uploads/2026/12/epias-bulten-09.12.2026.pdf"
 }
