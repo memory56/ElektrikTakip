@@ -51,20 +51,21 @@
     "2026-12-09": 1.829,
     "2026-12-10": 1.876,
     "2026-12-11": 1.889,
-    "2026-12-12": 1.882
+    "2026-12-12": 1.882,
+    "2026-12-13": 1.889
    },
    "ad": "3 - Termosifon",
    "kategori": "cz",
    "online": true,
-   "anlikW": 1897.9,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikW": 0.0,
+   "anlikZaman": "2026-12-14 08:17",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1891,
     "maksW": 1910,
     "beklemeW": 0.0,
     "kayit": 9,
-    "tarih": "2026-12-13"
+    "tarih": "2026-12-14"
    }
   },
   "608610038caab5d88a54": {
@@ -110,20 +111,21 @@
     "2026-12-05": 0.0,
     "2026-12-10": 0.0,
     "2026-12-11": 0.0,
-    "2026-12-12": 0.893
+    "2026-12-12": 0.893,
+    "2026-12-13": 0.0
    },
    "ad": "1 - Çamaşır MAK",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikZaman": "2026-12-14 08:17",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 2103,
     "maksW": 2103,
     "beklemeW": 49.4,
     "kayit": 1,
-    "tarih": "2026-12-13"
+    "tarih": "2026-12-14"
    }
   },
   "bf145e8184512a154cwoq6": {
@@ -186,20 +188,21 @@
     "2026-12-09": 0.089,
     "2026-12-10": 0.208,
     "2026-12-11": 0.09,
-    "2026-12-12": 0.095
+    "2026-12-12": 0.095,
+    "2026-12-13": 0.089
    },
    "ad": "5 - Y. O. Battaniye",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikZaman": "2026-12-14 08:17",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 44,
-    "maksW": 90,
+    "maksW": 89,
     "beklemeW": 0.0,
-    "kayit": 26,
-    "tarih": "2026-12-13"
+    "kayit": 24,
+    "tarih": "2026-12-14"
    }
   },
   "608610038caab5dfba47": {
@@ -250,20 +253,21 @@
     "2026-12-09": 0.0,
     "2026-12-10": 0.7,
     "2026-12-11": 0.0,
-    "2026-12-12": 0.0
+    "2026-12-12": 0.0,
+    "2026-12-13": 0.499
    },
    "ad": "4 - Bulaşık MAK. ",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikZaman": "2026-12-14 08:17",
    "yontem": "add_ele",
    "guc": {
-    "calismaW": 1833,
-    "maksW": 1860,
-    "beklemeW": 25.7,
-    "kayit": 6,
-    "tarih": "2026-12-13"
+    "calismaW": 1837,
+    "maksW": 1837,
+    "beklemeW": 23.3,
+    "kayit": 2,
+    "tarih": "2026-12-14"
    }
   },
   "bfbf453ada572d7f77e9ca": {
@@ -324,7 +328,7 @@
    "kategori": "cz",
    "online": false,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikZaman": "2026-12-14 08:17",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 91,
@@ -394,20 +398,21 @@
     "2026-12-09": 0.395,
     "2026-12-10": 0.241,
     "2026-12-11": 0.237,
-    "2026-12-12": 0.275
+    "2026-12-12": 0.275,
+    "2026-12-13": 0.028
    },
    "ad": "2 - Bilgisayar",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikZaman": "2026-12-14 08:17",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 70,
     "maksW": 132,
     "beklemeW": 0.0,
-    "kayit": 636,
-    "tarih": "2026-12-13"
+    "kayit": 602,
+    "tarih": "2026-12-14"
    }
   },
   "bf9c6a18b5fe5c1404acsb": {
@@ -474,14 +479,14 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikZaman": "2026-12-14 08:17",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 60,
     "maksW": 61,
     "beklemeW": 0.0,
     "kayit": 3,
-    "tarih": "2026-12-13"
+    "tarih": "2026-12-14"
    }
   },
   "bf6675e15035ea146ee7on": {
@@ -537,19 +542,20 @@
     "2026-12-09": 0.579,
     "2026-12-10": 0.531,
     "2026-12-11": 0.533,
-    "2026-12-12": 0.506
+    "2026-12-12": 0.506,
+    "2026-12-13": 0.453
    },
    "ad": "8-Elektrikli Ocak",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikZaman": "2026-12-14 08:17",
    "guc": {
-    "calismaW": 1328,
+    "calismaW": 1329,
     "maksW": 2021,
     "beklemeW": 0.0,
-    "kayit": 81,
-    "tarih": "2026-12-13"
+    "kayit": 78,
+    "tarih": "2026-12-14"
    },
    "yontem": "add_ele"
   },
@@ -610,19 +616,20 @@
     "2026-12-09": 0.288,
     "2026-12-10": 0.043,
     "2026-12-11": 0.133,
-    "2026-12-12": 0.089
+    "2026-12-12": 0.089,
+    "2026-12-13": 0.09
    },
    "ad": "9-Elk. Battaniye S",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikZaman": "2026-12-14 08:17",
    "guc": {
     "calismaW": 44,
     "maksW": 88,
     "beklemeW": 0.0,
     "kayit": 19,
-    "tarih": "2026-12-13"
+    "tarih": "2026-12-14"
    },
    "yontem": "add_ele"
   },
@@ -683,13 +690,14 @@
     "2026-12-09": 0.0,
     "2026-12-10": 0.001,
     "2026-12-11": 0.001,
-    "2026-12-12": 0.001
+    "2026-12-12": 0.001,
+    "2026-12-13": 0.002
    },
    "ad": "10-Halı Isıtıcı",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-13 11:52",
+   "anlikZaman": "2026-12-14 08:17",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1085,
@@ -700,5 +708,5 @@
    }
   }
  },
- "guncelleme": "2026-12-13 11:52"
+ "guncelleme": "2026-12-14 08:17"
 }
