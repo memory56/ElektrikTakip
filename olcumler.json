@@ -61,7 +61,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikZaman": "2026-12-17 22:16",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1898,
@@ -124,7 +124,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikZaman": "2026-12-17 22:16",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 2103,
@@ -204,13 +204,13 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikZaman": "2026-12-17 22:16",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 45,
     "maksW": 89,
     "beklemeW": 0.0,
-    "kayit": 27,
+    "kayit": 25,
     "tarih": "2026-12-17"
    }
   },
@@ -272,12 +272,12 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikZaman": "2026-12-17 22:16",
    "yontem": "add_ele",
    "guc": {
-    "calismaW": 1837,
-    "maksW": 1837,
-    "beklemeW": 23.3,
+    "calismaW": 1844,
+    "maksW": 1844,
+    "beklemeW": 9.6,
     "kayit": 2,
     "tarih": "2026-12-17"
    }
@@ -345,7 +345,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikZaman": "2026-12-17 22:16",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 2991,
@@ -424,14 +424,14 @@
    "ad": "2 - Bilgisayar",
    "kategori": "cz",
    "online": true,
-   "anlikW": 96.5,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikW": 0.0,
+   "anlikZaman": "2026-12-17 22:16",
    "yontem": "add_ele",
    "guc": {
-    "calismaW": 71,
+    "calismaW": 73,
     "maksW": 119,
     "beklemeW": 0.0,
-    "kayit": 296,
+    "kayit": 248,
     "tarih": "2026-12-17"
    }
   },
@@ -503,7 +503,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikZaman": "2026-12-17 22:16",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 61,
@@ -576,12 +576,12 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikZaman": "2026-12-17 22:16",
    "guc": {
     "calismaW": 1330,
     "maksW": 2021,
     "beklemeW": 0.0,
-    "kayit": 60,
+    "kayit": 62,
     "tarih": "2026-12-17"
    },
    "yontem": "add_ele"
@@ -653,12 +653,12 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikZaman": "2026-12-17 22:16",
    "guc": {
     "calismaW": 45,
     "maksW": 45,
     "beklemeW": 0.0,
-    "kayit": 14,
+    "kayit": 15,
     "tarih": "2026-12-17"
    },
    "yontem": "add_ele"
@@ -730,7 +730,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 11:48",
+   "anlikZaman": "2026-12-17 22:16",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1085,
@@ -741,5 +741,5 @@
    }
   }
  },
- "guncelleme": "2026-12-17 11:48"
+ "guncelleme": "2026-12-17 22:16"
 }
