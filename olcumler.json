@@ -61,13 +61,13 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikZaman": "2026-12-17 11:48",
    "yontem": "add_ele",
    "guc": {
-    "calismaW": 1891,
+    "calismaW": 1898,
     "maksW": 1910,
     "beklemeW": 0.0,
-    "kayit": 9,
+    "kayit": 8,
     "tarih": "2026-12-17"
    }
   },
@@ -124,7 +124,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikZaman": "2026-12-17 11:48",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 2103,
@@ -204,13 +204,13 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikZaman": "2026-12-17 11:48",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 45,
     "maksW": 89,
     "beklemeW": 0.0,
-    "kayit": 25,
+    "kayit": 27,
     "tarih": "2026-12-17"
    }
   },
@@ -272,7 +272,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikZaman": "2026-12-17 11:48",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1837,
@@ -345,7 +345,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikZaman": "2026-12-17 11:48",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 2991,
@@ -424,14 +424,14 @@
    "ad": "2 - Bilgisayar",
    "kategori": "cz",
    "online": true,
-   "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikW": 96.5,
+   "anlikZaman": "2026-12-17 11:48",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 71,
     "maksW": 119,
     "beklemeW": 0.0,
-    "kayit": 328,
+    "kayit": 296,
     "tarih": "2026-12-17"
    }
   },
@@ -503,7 +503,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikZaman": "2026-12-17 11:48",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 61,
@@ -576,12 +576,12 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikZaman": "2026-12-17 11:48",
    "guc": {
-    "calismaW": 1346,
+    "calismaW": 1330,
     "maksW": 2021,
     "beklemeW": 0.0,
-    "kayit": 58,
+    "kayit": 60,
     "tarih": "2026-12-17"
    },
    "yontem": "add_ele"
@@ -652,13 +652,13 @@
    "ad": "9-Elk. Battaniye S",
    "kategori": "cz",
    "online": true,
-   "anlikW": 44.6,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikW": 0.0,
+   "anlikZaman": "2026-12-17 11:48",
    "guc": {
     "calismaW": 45,
     "maksW": 45,
     "beklemeW": 0.0,
-    "kayit": 11,
+    "kayit": 14,
     "tarih": "2026-12-17"
    },
    "yontem": "add_ele"
@@ -730,7 +730,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-17 04:35",
+   "anlikZaman": "2026-12-17 11:48",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1085,
@@ -741,5 +741,5 @@
    }
   }
  },
- "guncelleme": "2026-12-17 04:35"
+ "guncelleme": "2026-12-17 11:48"
 }
