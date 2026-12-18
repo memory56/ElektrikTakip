@@ -1209,6 +1209,27 @@
     "kaynak": "olculen"
    },
    "mesaj": "Buzdolabı planı 1,35 kWh/gün yapıldı (evdeyken ölçülen ortalama)"
+  },
+  {
+   "id": "fatura-2026-12",
+   "tip": "fatura",
+   "kayit": {
+    "donem": "2026-12",
+    "ilkTarih": "2026-11-19",
+    "sonTarih": "2026-12-18",
+    "ilkEndeks": 35063.839,
+    "sonEndeks": 35396.838,
+    "kwh": 332.999,
+    "enerjiBF": 3.625957,
+    "dagitimBF": 2.4249,
+    "dagitimTL": 807.49,
+    "etv": 60.37,
+    "kdv": 207.53,
+    "faturaTutar": 2282.83,
+    "odenecek": 2280.0,
+    "kaynak": "xml-otomatik"
+   },
+   "mesaj": "2026-12 faturası eklendi: 333.0 kWh, 2280 TL"
   }
  ]
 }
