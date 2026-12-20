@@ -3,9 +3,10 @@
   "gun": "2026-12-20",
   "ad": "Termosifon",
   "limit": 2.5,
-  "bugunKwh": 0.0,
+  "bugunKwh": 2.665,
   "acik": false,
-  "kontrol": "2026-12-20 00:48"
+  "kontrol": "2026-12-20 13:36",
+  "kapatildi": "13:36"
  },
- "guncelleme": "2026-12-20 00:48"
+ "guncelleme": "2026-12-20 13:36"
 }
