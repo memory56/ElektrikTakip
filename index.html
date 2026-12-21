@@ -834,10 +834,11 @@ function renderOzet(){
   tahminKaydet();
 }
 
-/* Yıllık bütçe: ayarlar.butce[yil] = {kis, ara, yaz} (kWh/gün) */
+/* Yıllık bütçe: ayarlar.butce[yil] = {kis, ara, yaz} (kWh/gün); isteğe bağlı aylik[0..11] = o ayın kWh hedefi (mevsim limitinin yerine geçer) */
 const MEVSIM = [0,0,0,1,1,1,2,2,1,1,1,0]; // 0 kış, 1 bahar/güz, 2 yaz
 const MEVSIM_AD = ['Kış','Bahar/Güz','Yaz'];
 function butceAy(b, mi){ return +[b.kis, b.ara, b.yaz][MEVSIM[mi]] || 0; }
+function butceAyKwh(b, mi, gun){ const a=b.aylik; const v = a!=null ? +a[mi] : NaN; return (a!=null && a[mi]!=null && !isNaN(v)) ? v : butceAy(b,mi)*gun; }
 let _btYil = null;
 function renderButce(o, yil){
   const b = ayarlar.butce && ayarlar.butce[yil];
@@ -846,14 +847,14 @@ function renderButce(o, yil){
   const ae=document.activeElement; if(!(ae && ae.id && ae.id.startsWith('bt-'))){ $('bt-kis').value=String(b.kis).replace('.',','); $('bt-ara').value=String(b.ara).replace('.',','); $('bt-yaz').value=String(b.yaz).replace('.',','); }
   const bugun=todayN(); let topB=0, topT=0, rows='';
   o.aylar.forEach((a,mi)=>{
-    const ym=a.ym, gun=dim(ym), lim=butceAy(b,mi), butce=lim*gun, tahmin=a.g+a.p;
+    const ym=a.ym, gun=dim(ym), butce=butceAyKwh(b,mi,gun), lim=butce/gun, aylikMi=b.aylik&&b.aylik[mi]!=null, tahmin=a.g+a.p;
     topB+=butce; topT+=tahmin;
     const bas=d2n(ym+'-01'), son=bas+gun-1;
     const durum = son<bas ? '' : (bugun>son ? 'gecmis' : (bugun>=bas ? 'simdi' : 'gelecek'));
     const ort = a.gGun ? a.g/a.gGun : NaN;
     const iyi = tahmin <= butce*1.0001;
     rows += `<tr class="${durum==='simdi'?'now':''}"><td><b>${AYLAR_UZUN[mi]}</b> <span class="hint">${MEVSIM_AD[MEVSIM[mi]]}</span></td>
-      <td>${fmt(lim,1)}</td><td>${fmt0(butce)}</td>
+      <td>${fmt(lim,1)}</td><td>${fmt0(butce)}${aylikMi?' <span class="hint">aylık hedef</span>':''}</td>
       <td>${a.gGun? fmt0(a.g)+` <span class="hint">(${a.gGun} gün · ${fmt(ort,1)}/gün)</span>` : '—'}</td>
       <td>${fmt0(tahmin)}</td><td>${iyi? '✅' : '⚠️ '+fmt0(tahmin-butce)+' kWh fazla'}</td></tr>`;
   });
@@ -861,14 +862,14 @@ function renderButce(o, yil){
   $('butce-tablo').innerHTML = `<table><thead><tr><th>Ay</th><th>Limit kWh/gün</th><th>Bütçe kWh</th><th>Gerçekleşen</th><th>Tahmin (ay sonu)</th><th>Durum</th></tr></thead><tbody>${rows}
     <tr><td><b>Toplam</b></td><td></td><td><b>${fmt0(topB)}</b></td><td></td><td><b>${fmt0(topT)}</b></td><td>${topT<=topB?'✅':'⚠️'}</td></tr></tbody></table>`;
   const lim=limitYil(yil);
-  $('butce-not').innerHTML = `Bütçe toplamı ${fmt0(topB)} kWh, yıllık sınır ${fmt0(lim)} kWh: ${topB<=lim? `<b>${fmt0(lim-topB)} kWh</b> yedek pay.` : `⚠️ bütçe sınırı ${fmt0(topB-lim)} kWh aşıyor, limitleri düşürün.`} Tahmin sütunu cihaz planına göredir; plan bütçeden yüksekse ⚠️ çıkar.`;
+  $('butce-not').innerHTML = `Bütçe toplamı ${fmt0(topB)} kWh, yıllık sınır ${fmt0(lim)} kWh: ${topB<=lim? `<b>${fmt0(lim-topB)} kWh</b> yedek pay.` : `⚠️ bütçe sınırı ${fmt0(topB-lim)} kWh aşıyor, limitleri düşürün.`} Tahmin sütunu cihaz planına göredir; plan bütçeden yüksekse ⚠️ çıkar.${b.aylik? ' Aylık hedef girilen aylarda mevsim limiti yerine o hedef kullanılır.' : ''}`;
 }
 $('bt-save').addEventListener('click',()=>{
   if(!_btYil) return;
   const v=id=>{ const n=parseFloat(String($(id).value).replace(',','.')); return isNaN(n)?null:n; };
   const r={kis:v('bt-kis'), ara:v('bt-ara'), yaz:v('bt-yaz')};
   if(r.kis===null||r.ara===null||r.yaz===null){ toast('Üç limiti de girin.',true); return; }
-  db.ref(`${ROOT}/ayarlar/butce/${_btYil}`).set(r).then(()=>toast('Bütçe limitleri kaydedildi.'));
+  db.ref(`${ROOT}/ayarlar/butce/${_btYil}`).update(r).then(()=>toast('Bütçe limitleri kaydedildi.'));
 });
 function brutBirim(ebf){ const p=P(); return (ebf*(1+p.etv)+p.dag)*(1+p.kdv); }
 function renderKis(ds, sf){
@@ -1576,7 +1577,8 @@ function guncellemeUygula(){
         else { console.warn('cihaz bulunamadı', op.cihaz); continue; }
       }
       if(op.tip==='butce'){
-        await db.ref(`${ROOT}/ayarlar/butce/${op.yil}`).set({kis:+op.kis, ara:+op.ara, yaz:+op.yaz});
+        if(op.kis==null && Array.isArray(op.aylik)) await db.ref(`${ROOT}/ayarlar/butce/${op.yil}`).update({aylik:op.aylik.map(Number)}); // yalnız aylık hedefler, mevsim limitleri korunur
+        else { const br={kis:+op.kis, ara:+op.ara, yaz:+op.yaz}; if(Array.isArray(op.aylik)) br.aylik=op.aylik.map(Number); await db.ref(`${ROOT}/ayarlar/butce/${op.yil}`).set(br); }
       }
       if(op.tip==='yokluk'){
         const y = (await db.ref(`${ROOT}/ayarlar/yokluk`).once('value')).val() || {};
