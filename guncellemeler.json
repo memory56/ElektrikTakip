@@ -1265,6 +1265,14 @@
    "prizId": "bf53d7d4aa339490f2iclq",
    "cihaz": "Klima 1",
    "mesaj": "TOMZN akıllı sigorta Klima 1 ile eşleştirildi (23 Ara 2026'dan itibaren ölçülen)"
+  },
+  {
+   "id": "2026-12-23-yokluk-ocak-2027-donus15",
+   "tip": "yokluk",
+   "bas": "2027-01-01",
+   "bit": "2027-01-14",
+   "kwh": 2.4,
+   "mesaj": "Ocak yokluğu güncellendi: 1–14 Oca 2027, 2,4 kWh/gün (dönüş 15 Ocak akşamı)"
   }
  ]
 }
