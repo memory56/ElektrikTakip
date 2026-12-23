@@ -1,270 +1,2440 @@
 {
- "priz": "608610038caab5d7c74b",
- "olusturma": "2026-12-10 09:46",
+ "priz": "bf53d7d4aa339490f2iclq",
+ "olusturma": "2026-12-23 11:31",
  "kayitlar": [
   {
-   "zaman": "2026-12-10 08:15:00",
-   "kod": "cur_power",
-   "deger": 48.2,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:15:30",
-   "kod": "cur_power",
-   "deger": 100.6,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:17:18",
-   "kod": "cur_power",
-   "deger": 68.0,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:18:14",
-   "kod": "cur_power",
-   "deger": 96.9,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:18:44",
-   "kod": "cur_power",
-   "deger": 55.6,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:19:28",
-   "kod": "cur_power",
-   "deger": 82.4,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:19:33",
-   "kod": "cur_power",
-   "deger": 52.2,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:20:50",
-   "kod": "cur_power",
-   "deger": 72.3,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:23:04",
-   "kod": "cur_power",
-   "deger": 109.9,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:23:34",
-   "kod": "cur_power",
-   "deger": 51.5,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:25:31",
-   "kod": "cur_power",
-   "deger": 73.4,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:26:01",
-   "kod": "cur_power",
-   "deger": 113.8,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:26:37",
-   "kod": "cur_power",
-   "deger": 77.4,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:27:07",
-   "kod": "cur_power",
-   "deger": 101.3,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:27:58",
-   "kod": "cur_power",
-   "deger": 70.4,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:28:32",
+   "zaman": "2026-12-23 08:42:41",
    "kod": "add_ele",
-   "deger": 0.018,
+   "deger": 0.003,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:30:42",
+   "zaman": "2026-12-23 08:42:41",
    "kod": "cur_power",
-   "deger": 98.7,
+   "deger": 5.5,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:31:16",
+   "zaman": "2026-12-23 09:01:17",
    "kod": "cur_power",
-   "deger": 59.1,
+   "deger": 164.5,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:36:53",
+   "zaman": "2026-12-23 09:01:22",
    "kod": "cur_power",
-   "deger": 79.4,
+   "deger": 234.7,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:37:26",
+   "zaman": "2026-12-23 09:01:27",
    "kod": "cur_power",
-   "deger": 52.0,
+   "deger": 315.2,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:37:31",
+   "zaman": "2026-12-23 09:02:02",
    "kod": "cur_power",
-   "deger": 85.0,
+   "deger": 526.0,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:38:03",
+   "zaman": "2026-12-23 09:02:52",
    "kod": "cur_power",
-   "deger": 50.0,
+   "deger": 554.8,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:39:34",
+   "zaman": "2026-12-23 09:03:02",
    "kod": "cur_power",
-   "deger": 80.3,
+   "deger": 597.2,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:40:06",
+   "zaman": "2026-12-23 09:03:07",
    "kod": "cur_power",
-   "deger": 53.9,
+   "deger": 712.5,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:45:19",
+   "zaman": "2026-12-23 09:03:12",
    "kod": "cur_power",
-   "deger": 74.2,
+   "deger": 794.0,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:45:49",
+   "zaman": "2026-12-23 09:03:22",
    "kod": "cur_power",
-   "deger": 49.0,
+   "deger": 932.0,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:47:38",
+   "zaman": "2026-12-23 09:03:32",
    "kod": "cur_power",
-   "deger": 82.1,
+   "deger": 953.8,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:48:08",
+   "zaman": "2026-12-23 09:03:42",
    "kod": "cur_power",
-   "deger": 51.3,
+   "deger": 982.5,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:58:33",
+   "zaman": "2026-12-23 09:03:42",
+   "kod": "cur_power",
+   "deger": 981.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:52",
+   "kod": "cur_power",
+   "deger": 1010.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:02",
+   "kod": "cur_power",
+   "deger": 1032.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:12",
+   "kod": "cur_power",
+   "deger": 1047.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:22",
+   "kod": "cur_power",
+   "deger": 1052.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:32",
+   "kod": "cur_power",
+   "deger": 1068.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:42",
+   "kod": "cur_power",
+   "deger": 1078.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:52",
+   "kod": "cur_power",
+   "deger": 1100.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:02",
+   "kod": "cur_power",
+   "deger": 1108.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:12",
+   "kod": "cur_power",
+   "deger": 1112.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:22",
+   "kod": "cur_power",
+   "deger": 1126.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:32",
+   "kod": "cur_power",
+   "deger": 1125.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:42",
+   "kod": "cur_power",
+   "deger": 1137.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:52",
+   "kod": "cur_power",
+   "deger": 1144.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:02",
+   "kod": "cur_power",
+   "deger": 1154.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:12",
+   "kod": "cur_power",
+   "deger": 1164.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:22",
+   "kod": "cur_power",
+   "deger": 1165.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:32",
+   "kod": "cur_power",
+   "deger": 1174.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:42",
+   "kod": "cur_power",
+   "deger": 1259.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:52",
+   "kod": "cur_power",
+   "deger": 1258.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:02",
+   "kod": "cur_power",
+   "deger": 1270.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:12",
+   "kod": "cur_power",
+   "deger": 1280.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:22",
+   "kod": "cur_power",
+   "deger": 1284.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:32",
+   "kod": "cur_power",
+   "deger": 1298.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:35",
    "kod": "add_ele",
-   "deger": 0.026,
+   "deger": 0.1,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:15:16",
+   "zaman": "2026-12-23 09:07:42",
    "kod": "cur_power",
-   "deger": 78.9,
+   "deger": 1301.7,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:15:46",
+   "zaman": "2026-12-23 09:07:52",
    "kod": "cur_power",
-   "deger": 48.2,
+   "deger": 1316.4,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:16:59",
+   "zaman": "2026-12-23 09:08:02",
    "kod": "cur_power",
-   "deger": 66.6,
+   "deger": 1316.0,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:28:33",
+   "zaman": "2026-12-23 09:08:12",
+   "kod": "cur_power",
+   "deger": 1323.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:22",
+   "kod": "cur_power",
+   "deger": 1328.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:32",
+   "kod": "cur_power",
+   "deger": 1330.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:42",
+   "kod": "cur_power",
+   "deger": 1336.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:52",
+   "kod": "cur_power",
+   "deger": 1346.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:02",
+   "kod": "cur_power",
+   "deger": 1354.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:12",
+   "kod": "cur_power",
+   "deger": 1356.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:22",
+   "kod": "cur_power",
+   "deger": 1356.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:28",
+   "kod": "cur_power",
+   "deger": 1356.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:32",
+   "kod": "cur_power",
+   "deger": 1357.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:42",
+   "kod": "cur_power",
+   "deger": 1370.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:52",
+   "kod": "cur_power",
+   "deger": 1366.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:02",
+   "kod": "cur_power",
+   "deger": 1370.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:12",
+   "kod": "cur_power",
+   "deger": 1383.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:22",
+   "kod": "cur_power",
+   "deger": 1378.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:32",
+   "kod": "cur_power",
+   "deger": 1387.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:42",
+   "kod": "cur_power",
+   "deger": 1388.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:52",
+   "kod": "cur_power",
+   "deger": 1393.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:02",
+   "kod": "cur_power",
+   "deger": 1390.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:12",
+   "kod": "cur_power",
+   "deger": 1391.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:22",
+   "kod": "cur_power",
+   "deger": 1399.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:32",
+   "kod": "cur_power",
+   "deger": 1407.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:42",
+   "kod": "cur_power",
+   "deger": 1411.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:52",
+   "kod": "cur_power",
+   "deger": 1405.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:00",
    "kod": "add_ele",
-   "deger": 0.025,
+   "deger": 0.1,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:35:23",
+   "zaman": "2026-12-23 09:12:02",
    "kod": "cur_power",
-   "deger": 32.5,
+   "deger": 1410.6,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:35:28",
+   "zaman": "2026-12-23 09:12:12",
    "kod": "cur_power",
-   "deger": 53.5,
+   "deger": 1417.2,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:35:58",
+   "zaman": "2026-12-23 09:12:22",
    "kod": "cur_power",
-   "deger": 31.3,
+   "deger": 1419.0,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:41:15",
-   "kod": "cur_power",
-   "deger": 31.0,
+   "zaman": "2026-12-23 09:22:00",
+   "kod": "add_ele",
+   "deger": 0.243,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:41:59",
+   "zaman": "2026-12-23 09:22:00",
    "kod": "cur_power",
-   "deger": 31.3,
+   "deger": 1331.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:10",
+   "kod": "cur_power",
+   "deger": 1324.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:20",
+   "kod": "cur_power",
+   "deger": 1326.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:30",
+   "kod": "cur_power",
+   "deger": 1320.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:40",
+   "kod": "cur_power",
+   "deger": 1318.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:50",
+   "kod": "cur_power",
+   "deger": 1317.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:00",
+   "kod": "cur_power",
+   "deger": 1309.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:10",
+   "kod": "cur_power",
+   "deger": 1314.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:20",
+   "kod": "cur_power",
+   "deger": 1306.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:30",
+   "kod": "cur_power",
+   "deger": 1310.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:40",
+   "kod": "cur_power",
+   "deger": 1301.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:50",
+   "kod": "cur_power",
+   "deger": 1290.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:00",
+   "kod": "cur_power",
+   "deger": 1298.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:10",
+   "kod": "cur_power",
+   "deger": 1300.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:20",
+   "kod": "cur_power",
+   "deger": 1295.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:30",
+   "kod": "cur_power",
+   "deger": 1298.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:40",
+   "kod": "cur_power",
+   "deger": 1296.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:50",
+   "kod": "cur_power",
+   "deger": 1288.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:00",
+   "kod": "cur_power",
+   "deger": 1296.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:20",
+   "kod": "cur_power",
+   "deger": 1295.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:30",
+   "kod": "cur_power",
+   "deger": 1298.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:40",
+   "kod": "cur_power",
+   "deger": 1288.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:50",
+   "kod": "cur_power",
+   "deger": 1289.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:00",
+   "kod": "cur_power",
+   "deger": 1291.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:10",
+   "kod": "cur_power",
+   "deger": 1296.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:20",
+   "kod": "cur_power",
+   "deger": 1301.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:30",
+   "kod": "cur_power",
+   "deger": 1297.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:37",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:40",
+   "kod": "cur_power",
+   "deger": 1300.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:50",
+   "kod": "cur_power",
+   "deger": 1297.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:00",
+   "kod": "cur_power",
+   "deger": 1298.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:10",
+   "kod": "cur_power",
+   "deger": 1301.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:20",
+   "kod": "cur_power",
+   "deger": 1305.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:30",
+   "kod": "cur_power",
+   "deger": 1300.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:38",
+   "kod": "cur_power",
+   "deger": 1311.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:40",
+   "kod": "cur_power",
+   "deger": 1302.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:50",
+   "kod": "cur_power",
+   "deger": 1313.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:00",
+   "kod": "cur_power",
+   "deger": 1300.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:10",
+   "kod": "cur_power",
+   "deger": 1302.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:20",
+   "kod": "cur_power",
+   "deger": 1306.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:30",
+   "kod": "cur_power",
+   "deger": 1312.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:40",
+   "kod": "cur_power",
+   "deger": 1315.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:50",
+   "kod": "cur_power",
+   "deger": 1309.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:00",
+   "kod": "cur_power",
+   "deger": 1313.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:10",
+   "kod": "cur_power",
+   "deger": 1318.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:20",
+   "kod": "cur_power",
+   "deger": 1316.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:30",
+   "kod": "cur_power",
+   "deger": 1312.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:40",
+   "kod": "cur_power",
+   "deger": 1320.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:50",
+   "kod": "cur_power",
+   "deger": 1319.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:00",
+   "kod": "cur_power",
+   "deger": 1326.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:10",
+   "kod": "cur_power",
+   "deger": 1327.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:20",
+   "kod": "cur_power",
+   "deger": 1334.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:30",
+   "kod": "cur_power",
+   "deger": 1333.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:38",
+   "kod": "cur_power",
+   "deger": 1330.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:40",
+   "kod": "cur_power",
+   "deger": 1332.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:50",
+   "kod": "cur_power",
+   "deger": 1324.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:00",
+   "kod": "cur_power",
+   "deger": 1332.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:10",
+   "kod": "cur_power",
+   "deger": 1338.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:11",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:20",
+   "kod": "cur_power",
+   "deger": 1340.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:30",
+   "kod": "cur_power",
+   "deger": 1343.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:40",
+   "kod": "cur_power",
+   "deger": 1344.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:50",
+   "kod": "cur_power",
+   "deger": 1338.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:00",
+   "kod": "cur_power",
+   "deger": 1335.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:10",
+   "kod": "cur_power",
+   "deger": 1337.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:20",
+   "kod": "cur_power",
+   "deger": 1341.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:30",
+   "kod": "cur_power",
+   "deger": 1346.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:40",
+   "kod": "cur_power",
+   "deger": 1343.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:50",
+   "kod": "cur_power",
+   "deger": 1352.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:00",
+   "kod": "cur_power",
+   "deger": 1350.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:10",
+   "kod": "cur_power",
+   "deger": 1350.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:20",
+   "kod": "cur_power",
+   "deger": 1343.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:30",
+   "kod": "cur_power",
+   "deger": 1347.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:38",
+   "kod": "cur_power",
+   "deger": 1347.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:40",
+   "kod": "cur_power",
+   "deger": 1353.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:50",
+   "kod": "cur_power",
+   "deger": 1351.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:00",
+   "kod": "cur_power",
+   "deger": 1357.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:10",
+   "kod": "cur_power",
+   "deger": 1356.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:20",
+   "kod": "cur_power",
+   "deger": 1361.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:30",
+   "kod": "cur_power",
+   "deger": 1355.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:40",
+   "kod": "cur_power",
+   "deger": 1354.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:50",
+   "kod": "cur_power",
+   "deger": 1355.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:00",
+   "kod": "cur_power",
+   "deger": 1366.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:10",
+   "kod": "cur_power",
+   "deger": 1354.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:20",
+   "kod": "cur_power",
+   "deger": 1359.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:30",
+   "kod": "cur_power",
+   "deger": 1365.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:38",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:40",
+   "kod": "cur_power",
+   "deger": 1361.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:50",
+   "kod": "cur_power",
+   "deger": 1364.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:36:00",
+   "kod": "cur_power",
+   "deger": 1363.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:36:10",
+   "kod": "cur_power",
+   "deger": 1358.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:36:20",
+   "kod": "cur_power",
+   "deger": 1365.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:36:30",
+   "kod": "cur_power",
+   "deger": 1368.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:36:40",
+   "kod": "cur_power",
+   "deger": 1365.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:36:50",
+   "kod": "cur_power",
+   "deger": 1365.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:37:24",
+   "kod": "cur_power",
+   "deger": 1370.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:37:34",
+   "kod": "cur_power",
+   "deger": 1367.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:37:44",
+   "kod": "cur_power",
+   "deger": 1374.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:37:54",
+   "kod": "cur_power",
+   "deger": 1370.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:38:04",
+   "kod": "cur_power",
+   "deger": 1369.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:38:14",
+   "kod": "cur_power",
+   "deger": 1378.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:38:24",
+   "kod": "cur_power",
+   "deger": 1379.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:38:34",
+   "kod": "cur_power",
+   "deger": 1373.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:38:44",
+   "kod": "cur_power",
+   "deger": 1375.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:38:54",
+   "kod": "cur_power",
+   "deger": 1374.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:39:04",
+   "kod": "cur_power",
+   "deger": 1370.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:39:14",
+   "kod": "cur_power",
+   "deger": 1367.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:39:24",
+   "kod": "cur_power",
+   "deger": 1362.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:39:34",
+   "kod": "cur_power",
+   "deger": 1360.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:39:44",
+   "kod": "cur_power",
+   "deger": 1357.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:39:54",
+   "kod": "cur_power",
+   "deger": 1369.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:40:02",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:40:04",
+   "kod": "cur_power",
+   "deger": 1370.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:40:14",
+   "kod": "cur_power",
+   "deger": 1366.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:40:24",
+   "kod": "cur_power",
+   "deger": 1368.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:45:38",
+   "kod": "add_ele",
+   "deger": 0.127,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:45:38",
+   "kod": "cur_power",
+   "deger": 1359.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:45:48",
+   "kod": "cur_power",
+   "deger": 1365.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:45:58",
+   "kod": "cur_power",
+   "deger": 1364.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:46:08",
+   "kod": "cur_power",
+   "deger": 1359.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:46:18",
+   "kod": "cur_power",
+   "deger": 1366.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:46:38",
+   "kod": "cur_power",
+   "deger": 1366.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:46:48",
+   "kod": "cur_power",
+   "deger": 1362.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:46:58",
+   "kod": "cur_power",
+   "deger": 1359.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:47:08",
+   "kod": "cur_power",
+   "deger": 1356.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:47:18",
+   "kod": "cur_power",
+   "deger": 1367.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:47:28",
+   "kod": "cur_power",
+   "deger": 1365.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:47:38",
+   "kod": "cur_power",
+   "deger": 1360.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:47:48",
+   "kod": "cur_power",
+   "deger": 1364.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:47:58",
+   "kod": "cur_power",
+   "deger": 1359.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:48:08",
+   "kod": "cur_power",
+   "deger": 1364.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:48:18",
+   "kod": "cur_power",
+   "deger": 1358.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:48:28",
+   "kod": "cur_power",
+   "deger": 1360.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:48:38",
+   "kod": "cur_power",
+   "deger": 1366.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:54:47",
+   "kod": "add_ele",
+   "deger": 0.207,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:54:47",
+   "kod": "cur_power",
+   "deger": 1363.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:54:57",
+   "kod": "cur_power",
+   "deger": 1359.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:55:07",
+   "kod": "cur_power",
+   "deger": 1366.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:55:17",
+   "kod": "cur_power",
+   "deger": 1359.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:55:27",
+   "kod": "cur_power",
+   "deger": 1362.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:55:37",
+   "kod": "cur_power",
+   "deger": 1365.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:55:42",
+   "kod": "cur_power",
+   "deger": 1360.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:55:47",
+   "kod": "cur_power",
+   "deger": 1366.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:55:57",
+   "kod": "cur_power",
+   "deger": 1371.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:56:02",
+   "kod": "cur_power",
+   "deger": 1366.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:56:07",
+   "kod": "cur_power",
+   "deger": 1369.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:56:09",
+   "kod": "cur_power",
+   "deger": 1362.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:56:17",
+   "kod": "cur_power",
+   "deger": 1364.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:56:27",
+   "kod": "cur_power",
+   "deger": 1366.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:56:37",
+   "kod": "cur_power",
+   "deger": 1367.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:56:47",
+   "kod": "cur_power",
+   "deger": 1367.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:56:50",
+   "kod": "cur_power",
+   "deger": 1368.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:56:57",
+   "kod": "cur_power",
+   "deger": 1370.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:57:07",
+   "kod": "cur_power",
+   "deger": 1363.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:57:17",
+   "kod": "cur_power",
+   "deger": 1366.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:57:27",
+   "kod": "cur_power",
+   "deger": 1361.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:57:37",
+   "kod": "cur_power",
+   "deger": 1366.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:57:47",
+   "kod": "cur_power",
+   "deger": 1361.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:57:57",
+   "kod": "cur_power",
+   "deger": 1367.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:58:07",
+   "kod": "cur_power",
+   "deger": 1373.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:58:17",
+   "kod": "cur_power",
+   "deger": 1367.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:58:27",
+   "kod": "cur_power",
+   "deger": 1368.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:58:37",
+   "kod": "cur_power",
+   "deger": 1375.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:58:47",
+   "kod": "cur_power",
+   "deger": 1371.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:58:57",
+   "kod": "cur_power",
+   "deger": 1379.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:59:07",
+   "kod": "cur_power",
+   "deger": 1375.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:59:09",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:59:17",
+   "kod": "cur_power",
+   "deger": 1368.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:59:27",
+   "kod": "cur_power",
+   "deger": 1369.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:59:37",
+   "kod": "cur_power",
+   "deger": 1370.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:59:47",
+   "kod": "cur_power",
+   "deger": 1370.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:00:33",
+   "kod": "cur_power",
+   "deger": 1367.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:00:43",
+   "kod": "cur_power",
+   "deger": 1369.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:00:53",
+   "kod": "cur_power",
+   "deger": 1370.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:01:03",
+   "kod": "cur_power",
+   "deger": 1376.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:01:13",
+   "kod": "cur_power",
+   "deger": 1367.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:01:23",
+   "kod": "cur_power",
+   "deger": 1372.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:01:33",
+   "kod": "cur_power",
+   "deger": 1373.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:01:43",
+   "kod": "cur_power",
+   "deger": 1368.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:01:53",
+   "kod": "cur_power",
+   "deger": 1372.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:02:03",
+   "kod": "cur_power",
+   "deger": 1375.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:02:13",
+   "kod": "cur_power",
+   "deger": 1375.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:02:23",
+   "kod": "cur_power",
+   "deger": 1378.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:02:33",
+   "kod": "cur_power",
+   "deger": 1382.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:02:43",
+   "kod": "cur_power",
+   "deger": 1382.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:02:53",
+   "kod": "cur_power",
+   "deger": 1380.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:03:03",
+   "kod": "cur_power",
+   "deger": 1381.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:03:13",
+   "kod": "cur_power",
+   "deger": 1382.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:03:23",
+   "kod": "cur_power",
+   "deger": 1390.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:03:30",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:03:33",
+   "kod": "cur_power",
+   "deger": 1385.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:03:42",
+   "kod": "cur_power",
+   "deger": 1386.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:13:30",
+   "kod": "add_ele",
+   "deger": 0.23,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:17:00",
+   "kod": "cur_power",
+   "deger": 1391.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:17:00",
+   "kod": "cur_power",
+   "deger": 1390.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:17:10",
+   "kod": "cur_power",
+   "deger": 1387.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:17:20",
+   "kod": "cur_power",
+   "deger": 1377.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:17:30",
+   "kod": "cur_power",
+   "deger": 1380.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:17:40",
+   "kod": "cur_power",
+   "deger": 1376.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:17:47",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:17:50",
+   "kod": "cur_power",
+   "deger": 1380.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:18:00",
+   "kod": "cur_power",
+   "deger": 1373.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:18:10",
+   "kod": "cur_power",
+   "deger": 1372.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:18:20",
+   "kod": "cur_power",
+   "deger": 1380.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:18:30",
+   "kod": "cur_power",
+   "deger": 1377.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:18:40",
+   "kod": "cur_power",
+   "deger": 1376.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:18:50",
+   "kod": "cur_power",
+   "deger": 1369.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:19:00",
+   "kod": "cur_power",
+   "deger": 1379.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:19:10",
+   "kod": "cur_power",
+   "deger": 1373.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:19:20",
+   "kod": "cur_power",
+   "deger": 1374.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:19:30",
+   "kod": "cur_power",
+   "deger": 1371.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:19:40",
+   "kod": "cur_power",
+   "deger": 1372.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:19:50",
+   "kod": "cur_power",
+   "deger": 1371.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:20:00",
+   "kod": "cur_power",
+   "deger": 1367.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:26:20",
+   "kod": "add_ele",
+   "deger": 0.194,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:26:20",
+   "kod": "cur_power",
+   "deger": 1361.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:26:30",
+   "kod": "cur_power",
+   "deger": 1372.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:26:40",
+   "kod": "cur_power",
+   "deger": 1367.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:26:50",
+   "kod": "cur_power",
+   "deger": 1369.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:27:00",
+   "kod": "cur_power",
+   "deger": 1366.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:27:10",
+   "kod": "cur_power",
+   "deger": 1365.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:27:20",
+   "kod": "cur_power",
+   "deger": 1368.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:27:30",
+   "kod": "cur_power",
+   "deger": 1364.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:27:40",
+   "kod": "cur_power",
+   "deger": 1371.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:27:50",
+   "kod": "cur_power",
+   "deger": 1365.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:28:00",
+   "kod": "cur_power",
+   "deger": 1371.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:28:10",
+   "kod": "cur_power",
+   "deger": 1368.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:28:20",
+   "kod": "cur_power",
+   "deger": 1372.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:28:30",
+   "kod": "cur_power",
+   "deger": 1365.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:28:40",
+   "kod": "cur_power",
+   "deger": 1367.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:28:50",
+   "kod": "cur_power",
+   "deger": 1371.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:29:00",
+   "kod": "cur_power",
+   "deger": 1370.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:29:10",
+   "kod": "cur_power",
+   "deger": 1378.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:29:20",
+   "kod": "cur_power",
+   "deger": 1370.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:36:20",
+   "kod": "add_ele",
+   "deger": 0.23,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:46:20",
+   "kod": "add_ele",
+   "deger": 0.232,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:56:20",
+   "kod": "add_ele",
+   "deger": 0.231,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:56:44",
+   "kod": "cur_power",
+   "deger": 1386.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:56:45",
+   "kod": "cur_power",
+   "deger": 1374.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:56:54",
+   "kod": "cur_power",
+   "deger": 1377.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:56:58",
+   "kod": "cur_power",
+   "deger": 1380.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:57:04",
+   "kod": "cur_power",
+   "deger": 1383.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:57:14",
+   "kod": "cur_power",
+   "deger": 1379.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:57:24",
+   "kod": "cur_power",
+   "deger": 1381.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:57:34",
+   "kod": "cur_power",
+   "deger": 1380.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:57:44",
+   "kod": "cur_power",
+   "deger": 1377.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:57:54",
+   "kod": "cur_power",
+   "deger": 1383.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:58:04",
+   "kod": "cur_power",
+   "deger": 1380.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:58:14",
+   "kod": "cur_power",
+   "deger": 1383.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:58:24",
+   "kod": "cur_power",
+   "deger": 1379.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:58:34",
+   "kod": "cur_power",
+   "deger": 1387.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:58:44",
+   "kod": "cur_power",
+   "deger": 1390.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:58:54",
+   "kod": "cur_power",
+   "deger": 1383.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:59:04",
+   "kod": "cur_power",
+   "deger": 1383.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:59:14",
+   "kod": "cur_power",
+   "deger": 1378.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:59:24",
+   "kod": "cur_power",
+   "deger": 1382.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:59:34",
+   "kod": "cur_power",
+   "deger": 1390.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:59:44",
+   "kod": "cur_power",
+   "deger": 1387.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 10:59:54",
+   "kod": "cur_power",
+   "deger": 1384.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:00:47",
+   "kod": "cur_power",
+   "deger": 49.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:01:22",
+   "kod": "cur_power",
+   "deger": 14.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:03:57",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:12:39",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:15:08",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:15:18",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:15:28",
+   "kod": "cur_power",
+   "deger": 5.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:15:48",
+   "kod": "cur_power",
+   "deger": 5.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:15:58",
+   "kod": "cur_power",
+   "deger": 5.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:16:08",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:16:18",
+   "kod": "cur_power",
+   "deger": 5.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:16:28",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:16:38",
+   "kod": "cur_power",
+   "deger": 5.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:16:58",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:17:08",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:17:18",
+   "kod": "cur_power",
+   "deger": 5.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:17:28",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:17:38",
+   "kod": "cur_power",
+   "deger": 5.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 11:17:48",
+   "kod": "cur_power",
+   "deger": 5.3,
    "kaynak": "1",
    "id": 7
   }
