@@ -1258,6 +1258,13 @@
     "kaynak": "xml-otomatik"
    },
    "mesaj": "2026-12 faturası eklendi: 333.0 kWh, 2280 TL"
+  },
+  {
+   "id": "2026-12-23-priz-klima1",
+   "tip": "eslestir",
+   "prizId": "bf53d7d4aa339490f2iclq",
+   "cihaz": "Klima 1",
+   "mesaj": "TOMZN akıllı sigorta Klima 1 ile eşleştirildi (23 Ara 2026'dan itibaren ölçülen)"
   }
  ]
 }
