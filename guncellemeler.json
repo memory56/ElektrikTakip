@@ -1273,6 +1273,18 @@
    "bit": "2027-01-14",
    "kwh": 2.4,
    "mesaj": "Ocak yokluğu güncellendi: 1–14 Oca 2027, 2,4 kWh/gün (dönüş 15 Ocak akşamı)"
+  },
+  {
+   "id": "2026-12-23-klima1-olculen",
+   "tip": "cihazAlanlar",
+   "cihaz": "Klima 1",
+   "alanlar": {
+    "ilkSaatKwh": 1.35,
+    "saatKwh": 1.35,
+    "guc": 1370,
+    "kaynak": "olculen"
+   },
+   "mesaj": "Klima 1 ölçüme göre güncellendi: 1,35 kWh/saat, 1.370 W (23 Ara 2026, 2 saatlik ölçüm)"
   }
  ]
 }
