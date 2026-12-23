@@ -1,270 +1,4179 @@
 {
- "priz": "608610038caab5d7c74b",
- "olusturma": "2026-12-10 09:46",
+ "priz": "bf53d7d4aa339490f2iclq",
+ "olusturma": "2026-12-23 09:35",
+ "durum": [
+  {
+   "code": "switch",
+   "value": true
+  },
+  {
+   "code": "countdown_1",
+   "value": 0
+  },
+  {
+   "code": "add_ele",
+   "value": 100
+  },
+  {
+   "code": "cur_current",
+   "value": 6031
+  },
+  {
+   "code": "cur_power",
+   "value": 13648
+  },
+  {
+   "code": "cur_voltage",
+   "value": 2309
+  },
+  {
+   "code": "test_bit",
+   "value": 2
+  },
+  {
+   "code": "voltage_coe",
+   "value": 0
+  },
+  {
+   "code": "electric_coe",
+   "value": 0
+  },
+  {
+   "code": "power_coe",
+   "value": 0
+  },
+  {
+   "code": "electricity_coe",
+   "value": 0
+  },
+  {
+   "code": "fault",
+   "value": 0
+  },
+  {
+   "code": "relay_status",
+   "value": "last"
+  },
+  {
+   "code": "light_mode",
+   "value": "relay"
+  },
+  {
+   "code": "child_lock",
+   "value": false
+  },
+  {
+   "code": "cycle_time",
+   "value": ""
+  },
+  {
+   "code": "alarm_set_1",
+   "value": "BwAAAA=="
+  },
+  {
+   "code": "alarm_set_2",
+   "value": "AQEAPwMBAQkEAQBQ"
+  },
+  {
+   "code": "online_state",
+   "value": "online"
+  }
+ ],
+ "ozellikler": {
+  "category": "dlq",
+  "functions": [
+   {
+    "code": "switch",
+    "type": "Boolean",
+    "values": "{}"
+   },
+   {
+    "code": "countdown_1",
+    "type": "Integer",
+    "values": "{\"unit\":\"s\",\"min\":0,\"max\":86400,\"scale\":0,\"step\":1}"
+   },
+   {
+    "code": "relay_status",
+    "type": "Enum",
+    "values": "{\"range\":[\"power_off\",\"power_on\",\"last\"]}"
+   },
+   {
+    "code": "light_mode",
+    "type": "Enum",
+    "values": "{\"range\":[\"relay\",\"pos\",\"none\",\"on\"]}"
+   },
+   {
+    "code": "child_lock",
+    "type": "Boolean",
+    "values": "{}"
+   },
+   {
+    "code": "cycle_time",
+    "type": "String",
+    "values": "{\"maxlen\":255}"
+   },
+   {
+    "code": "alarm_set_1",
+    "type": "Raw",
+    "values": "{}"
+   },
+   {
+    "code": "alarm_set_2",
+    "type": "Raw",
+    "values": "{}"
+   },
+   {
+    "code": "online_state",
+    "type": "Enum",
+    "values": "{\"range\":[\"online\",\"offline\"]}"
+   }
+  ],
+  "status": [
+   {
+    "code": "switch",
+    "type": "Boolean",
+    "values": "{}"
+   },
+   {
+    "code": "countdown_1",
+    "type": "Integer",
+    "values": "{\"unit\":\"s\",\"min\":0,\"max\":86400,\"scale\":0,\"step\":1}"
+   },
+   {
+    "code": "add_ele",
+    "type": "Integer",
+    "values": "{\"min\":0,\"max\":9999999,\"scale\":3,\"step\":100}"
+   },
+   {
+    "code": "cur_current",
+    "type": "Integer",
+    "values": "{\"unit\":\"mA\",\"min\":0,\"max\":99999,\"scale\":0,\"step\":1}"
+   },
+   {
+    "code": "cur_power",
+    "type": "Integer",
+    "values": "{\"unit\":\"W\",\"min\":0,\"max\":260000,\"scale\":1,\"step\":1}"
+   },
+   {
+    "code": "cur_voltage",
+    "type": "Integer",
+    "values": "{\"unit\":\"V\",\"min\":0,\"max\":9999,\"scale\":1,\"step\":1}"
+   },
+   {
+    "code": "test_bit",
+    "type": "Integer",
+    "values": "{\"min\":0,\"max\":5,\"scale\":0,\"step\":1}"
+   },
+   {
+    "code": "voltage_coe",
+    "type": "Integer",
+    "values": "{\"min\":0,\"max\":1000000,\"scale\":0,\"step\":1}"
+   },
+   {
+    "code": "electric_coe",
+    "type": "Integer",
+    "values": "{\"min\":0,\"max\":1000000,\"scale\":0,\"step\":1}"
+   },
+   {
+    "code": "power_coe",
+    "type": "Integer",
+    "values": "{\"min\":0,\"max\":1000000,\"scale\":0,\"step\":1}"
+   },
+   {
+    "code": "electricity_coe",
+    "type": "Integer",
+    "values": "{\"min\":0,\"max\":1000000,\"scale\":0,\"step\":1}"
+   },
+   {
+    "code": "fault",
+    "type": "Bitmap",
+    "values": "{\"label\":[\"ov_cr\",\"ov_vol\",\"ov_pwr\",\"ls_cr\",\"ls_vol\",\"ls_pow\",\"short_circuit_alarm\",\"overload_alarm\",\"leakagecurr_alarm\",\"self_test_alarm\",\"high_temp\",\"unbalance_alarm\",\"miss_phase_alarm\"]}"
+   },
+   {
+    "code": "relay_status",
+    "type": "Enum",
+    "values": "{\"range\":[\"power_off\",\"power_on\",\"last\"]}"
+   },
+   {
+    "code": "light_mode",
+    "type": "Enum",
+    "values": "{\"range\":[\"relay\",\"pos\",\"none\",\"on\"]}"
+   },
+   {
+    "code": "child_lock",
+    "type": "Boolean",
+    "values": "{}"
+   },
+   {
+    "code": "cycle_time",
+    "type": "String",
+    "values": "{\"maxlen\":255}"
+   },
+   {
+    "code": "alarm_set_1",
+    "type": "Raw",
+    "values": "{}"
+   },
+   {
+    "code": "alarm_set_2",
+    "type": "Raw",
+    "values": "{}"
+   },
+   {
+    "code": "online_state",
+    "type": "Enum",
+    "values": "{\"range\":[\"online\",\"offline\"]}"
+   }
+  ]
+ },
+ "tumDegerler": {
+  "properties": [
+   {
+    "code": "switch_1",
+    "custom_name": "",
+    "dp_id": 1,
+    "time": 1798001017757,
+    "type": "bool",
+    "value": true
+   },
+   {
+    "code": "countdown_1",
+    "custom_name": "",
+    "dp_id": 9,
+    "time": 1798001017757,
+    "type": "value",
+    "value": 0
+   },
+   {
+    "code": "add_ele",
+    "custom_name": "",
+    "dp_id": 17,
+    "time": 1798007738000,
+    "type": "value",
+    "value": 100
+   },
+   {
+    "code": "cur_current",
+    "custom_name": "",
+    "dp_id": 18,
+    "time": 1798007750435,
+    "type": "value",
+    "value": 6031
+   },
+   {
+    "code": "cur_power",
+    "custom_name": "",
+    "dp_id": 19,
+    "time": 1798007750435,
+    "type": "value",
+    "value": 13648
+   },
+   {
+    "code": "cur_voltage",
+    "custom_name": "",
+    "dp_id": 20,
+    "time": 1798007750435,
+    "type": "value",
+    "value": 2309
+   },
+   {
+    "code": "test_bit",
+    "custom_name": "",
+    "dp_id": 21,
+    "time": 1798001015646,
+    "type": "value",
+    "value": 2
+   },
+   {
+    "code": "voltage_coe",
+    "custom_name": "",
+    "dp_id": 22,
+    "time": 1798001015646,
+    "type": "value",
+    "value": 0
+   },
+   {
+    "code": "electric_coe",
+    "custom_name": "",
+    "dp_id": 23,
+    "time": 1798001015646,
+    "type": "value",
+    "value": 0
+   },
+   {
+    "code": "power_coe",
+    "custom_name": "",
+    "dp_id": 24,
+    "time": 1798001015646,
+    "type": "value",
+    "value": 0
+   },
+   {
+    "code": "electricity_coe",
+    "custom_name": "",
+    "dp_id": 25,
+    "time": 1798001015646,
+    "type": "value",
+    "value": 0
+   },
+   {
+    "code": "fault",
+    "custom_name": "",
+    "dp_id": 26,
+    "time": 1798001017757,
+    "type": "bitmap",
+    "value": 0
+   },
+   {
+    "code": "relay_status",
+    "custom_name": "",
+    "dp_id": 38,
+    "time": 1798001017757,
+    "type": "enum",
+    "value": "memory"
+   },
+   {
+    "code": "light_mode",
+    "custom_name": "",
+    "dp_id": 40,
+    "time": 1798001017757,
+    "type": "enum",
+    "value": "relay"
+   },
+   {
+    "code": "child_lock",
+    "custom_name": "",
+    "dp_id": 41,
+    "time": 1798001017757,
+    "type": "bool",
+    "value": false
+   },
+   {
+    "code": "cycle_time",
+    "custom_name": "",
+    "dp_id": 42,
+    "time": 1798001017757,
+    "type": "string",
+    "value": ""
+   },
+   {
+    "code": "alarm_set_1",
+    "custom_name": "",
+    "dp_id": 48,
+    "time": 1798006920432,
+    "type": "raw",
+    "value": "BwAAAA=="
+   },
+   {
+    "code": "alarm_set_2",
+    "custom_name": "",
+    "dp_id": 49,
+    "time": 1798006920507,
+    "type": "raw",
+    "value": "AQEAPwMBAQkEAQBQ"
+   },
+   {
+    "code": "online_state",
+    "custom_name": "",
+    "dp_id": 66,
+    "time": 1798007640312,
+    "type": "enum",
+    "value": "online"
+   }
+  ]
+ },
  "kayitlar": [
   {
-   "zaman": "2026-12-10 08:15:00",
-   "kod": "cur_power",
-   "deger": 48.2,
+   "zaman": "2026-12-23 07:43:35",
+   "kod": "cur_current",
+   "deger": "89",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:15:30",
+   "zaman": "2026-12-23 07:43:35",
    "kod": "cur_power",
-   "deger": 100.6,
+   "deger": 5.5,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:17:18",
-   "kod": "cur_power",
-   "deger": 68.0,
+   "zaman": "2026-12-23 07:43:35",
+   "kod": "cur_voltage",
+   "deger": "2327",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:18:14",
-   "kod": "cur_power",
-   "deger": 96.9,
+   "zaman": "2026-12-23 07:43:35",
+   "kod": "alarm_set_1",
+   "deger": "BwAAAA==",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:18:44",
-   "kod": "cur_power",
-   "deger": 55.6,
+   "zaman": "2026-12-23 07:43:35",
+   "kod": "alarm_set_2",
+   "deger": "AQEAPwMBAQkEAQBQ",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:19:28",
-   "kod": "cur_power",
-   "deger": 82.4,
+   "zaman": "2026-12-23 07:43:35",
+   "kod": "test_bit",
+   "deger": "2",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:19:33",
-   "kod": "cur_power",
-   "deger": 52.2,
+   "zaman": "2026-12-23 07:43:35",
+   "kod": "voltage_coe",
+   "deger": "0",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:20:50",
-   "kod": "cur_power",
-   "deger": 72.3,
+   "zaman": "2026-12-23 07:43:35",
+   "kod": "electric_coe",
+   "deger": "0",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:23:04",
-   "kod": "cur_power",
-   "deger": 109.9,
+   "zaman": "2026-12-23 07:43:35",
+   "kod": "power_coe",
+   "deger": "0",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:23:34",
-   "kod": "cur_power",
-   "deger": 51.5,
+   "zaman": "2026-12-23 07:43:35",
+   "kod": "electricity_coe",
+   "deger": "0",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:25:31",
-   "kod": "cur_power",
-   "deger": 73.4,
+   "zaman": "2026-12-23 07:43:48",
+   "kod": "online_state",
+   "deger": "online",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:26:01",
-   "kod": "cur_power",
-   "deger": 113.8,
+   "zaman": "2026-12-23 07:43:48",
+   "kod": "cur_current",
+   "deger": "88",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:26:37",
+   "zaman": "2026-12-23 07:43:48",
    "kod": "cur_power",
-   "deger": 77.4,
+   "deger": 5.3,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:27:07",
-   "kod": "cur_power",
-   "deger": 101.3,
+   "zaman": "2026-12-23 07:43:48",
+   "kod": "cur_voltage",
+   "deger": "2328",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:27:58",
-   "kod": "cur_power",
-   "deger": 70.4,
+   "zaman": "2026-12-23 07:43:48",
+   "kod": "alarm_set_1",
+   "deger": "BwAAAA==",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:28:32",
+   "zaman": "2026-12-23 07:43:48",
+   "kod": "alarm_set_2",
+   "deger": "AQEAPwMBAQkEAQBQ",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:43:58",
+   "kod": "cur_power",
+   "deger": 5.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:08",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:08",
+   "kod": "cur_power",
+   "deger": 5.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:18",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:18",
+   "kod": "cur_voltage",
+   "deger": "2326",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:28",
+   "kod": "cur_power",
+   "deger": 5.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:28",
+   "kod": "cur_voltage",
+   "deger": "2328",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:38",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:38",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:38",
+   "kod": "cur_voltage",
+   "deger": "2329",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:48",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:48",
+   "kod": "cur_voltage",
+   "deger": "2330",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:58",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:58",
+   "kod": "cur_power",
+   "deger": 5.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:44:58",
+   "kod": "cur_voltage",
+   "deger": "2329",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:08",
+   "kod": "cur_current",
+   "deger": "87",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:08",
+   "kod": "cur_power",
+   "deger": 5.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:18",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:18",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:28",
+   "kod": "cur_power",
+   "deger": 5.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:28",
+   "kod": "cur_voltage",
+   "deger": "2328",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:38",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:38",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:48",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:45:48",
+   "kod": "cur_power",
+   "deger": 5.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:46:08",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:46:08",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:46:08",
+   "kod": "cur_voltage",
+   "deger": "2329",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:46:18",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:46:38",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:46:48",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:46:48",
+   "kod": "cur_power",
+   "deger": 5.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:46:58",
+   "kod": "cur_power",
+   "deger": 5.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:46:58",
+   "kod": "cur_voltage",
+   "deger": "2330",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:08",
+   "kod": "cur_power",
+   "deger": 5.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:18",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:18",
+   "kod": "cur_power",
+   "deger": 5.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:18",
+   "kod": "cur_voltage",
+   "deger": "2329",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:28",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:28",
+   "kod": "cur_power",
+   "deger": 5.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:28",
+   "kod": "cur_voltage",
+   "deger": "2330",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:38",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:38",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:48",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:48",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:47:58",
+   "kod": "cur_voltage",
+   "deger": "2331",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:48:08",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:48:08",
+   "kod": "cur_voltage",
+   "deger": "2328",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:48:18",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:48:18",
+   "kod": "cur_voltage",
+   "deger": "2329",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:48:28",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:48:28",
+   "kod": "cur_voltage",
+   "deger": "2328",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:48:38",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:48:49",
+   "kod": "cur_voltage",
+   "deger": "2327",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:49:08",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:49:08",
+   "kod": "cur_power",
+   "deger": 5.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:49:08",
+   "kod": "cur_voltage",
+   "deger": "2328",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:49:18",
+   "kod": "cur_power",
+   "deger": 5.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:49:18",
+   "kod": "cur_voltage",
+   "deger": "2329",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:49:28",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:49:28",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:49:38",
+   "kod": "cur_current",
+   "deger": "90",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:49:38",
+   "kod": "cur_voltage",
+   "deger": "2328",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:54:23",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:54:23",
+   "kod": "cur_power",
+   "deger": 5.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:54:23",
+   "kod": "cur_voltage",
+   "deger": "2325",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:54:33",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:54:33",
+   "kod": "cur_voltage",
+   "deger": "2326",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:54:43",
+   "kod": "cur_voltage",
+   "deger": "2327",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:54:53",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:54:53",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:55:03",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:55:33",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:55:33",
+   "kod": "cur_power",
+   "deger": 5.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:55:43",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:55:43",
+   "kod": "cur_voltage",
+   "deger": "2328",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:55:53",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:55:53",
+   "kod": "cur_voltage",
+   "deger": "2327",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:13",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:13",
+   "kod": "cur_power",
+   "deger": 5.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:23",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:23",
+   "kod": "cur_voltage",
+   "deger": "2326",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:33",
+   "kod": "cur_power",
+   "deger": 5.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:43",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:43",
+   "kod": "cur_power",
+   "deger": 5.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:53",
+   "kod": "cur_current",
+   "deger": "90",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:53",
+   "kod": "cur_power",
+   "deger": 5.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:56:53",
+   "kod": "cur_voltage",
+   "deger": "2328",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:57:03",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:57:03",
+   "kod": "cur_power",
+   "deger": 5.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:57:03",
+   "kod": "cur_voltage",
+   "deger": "2327",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 07:57:13",
+   "kod": "cur_current",
+   "deger": "88",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 08:12:41",
    "kod": "add_ele",
-   "deger": 0.018,
+   "deger": 0.002,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 08:30:42",
-   "kod": "cur_power",
-   "deger": 98.7,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:31:16",
-   "kod": "cur_power",
-   "deger": 59.1,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:36:53",
-   "kod": "cur_power",
-   "deger": 79.4,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:37:26",
-   "kod": "cur_power",
-   "deger": 52.0,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:37:31",
-   "kod": "cur_power",
-   "deger": 85.0,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:38:03",
-   "kod": "cur_power",
-   "deger": 50.0,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:39:34",
-   "kod": "cur_power",
-   "deger": 80.3,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:40:06",
-   "kod": "cur_power",
-   "deger": 53.9,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:45:19",
-   "kod": "cur_power",
-   "deger": 74.2,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:45:49",
-   "kod": "cur_power",
-   "deger": 49.0,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:47:38",
-   "kod": "cur_power",
-   "deger": 82.1,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:48:08",
-   "kod": "cur_power",
-   "deger": 51.3,
-   "kaynak": "1",
-   "id": 7
-  },
-  {
-   "zaman": "2026-12-10 08:58:33",
+   "zaman": "2026-12-23 08:42:41",
    "kod": "add_ele",
-   "deger": 0.026,
+   "deger": 0.003,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:15:16",
+   "zaman": "2026-12-23 08:42:41",
+   "kod": "cur_current",
+   "deger": "89",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 08:42:41",
    "kod": "cur_power",
-   "deger": 78.9,
+   "deger": 5.5,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:15:46",
+   "zaman": "2026-12-23 08:42:41",
+   "kod": "cur_voltage",
+   "deger": "2339",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:01:17",
+   "kod": "cur_current",
+   "deger": "935",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:01:17",
    "kod": "cur_power",
-   "deger": 48.2,
+   "deger": 164.5,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:16:59",
+   "zaman": "2026-12-23 09:01:17",
+   "kod": "cur_voltage",
+   "deger": "2336",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:01:22",
+   "kod": "cur_current",
+   "deger": "1311",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:01:22",
    "kod": "cur_power",
-   "deger": 66.6,
+   "deger": 234.7,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:28:33",
+   "zaman": "2026-12-23 09:01:27",
+   "kod": "cur_current",
+   "deger": "1709",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:01:27",
+   "kod": "cur_power",
+   "deger": 315.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:01:27",
+   "kod": "cur_voltage",
+   "deger": "2335",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:02:02",
+   "kod": "cur_current",
+   "deger": "2535",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:02:02",
+   "kod": "cur_power",
+   "deger": 526.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:02:02",
+   "kod": "cur_voltage",
+   "deger": "2329",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:02:52",
+   "kod": "cur_current",
+   "deger": "2610",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:02:52",
+   "kod": "cur_power",
+   "deger": 554.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:02:52",
+   "kod": "cur_voltage",
+   "deger": "2326",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:02:52",
+   "kod": "alarm_set_1",
+   "deger": "BwAAAA==",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:02:52",
+   "kod": "alarm_set_2",
+   "deger": "AQEAPwMBAQkEAQBQ",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:02",
+   "kod": "cur_current",
+   "deger": "2787",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:02",
+   "kod": "cur_power",
+   "deger": 597.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:02",
+   "kod": "cur_voltage",
+   "deger": "2327",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:07",
+   "kod": "cur_current",
+   "deger": "3260",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:07",
+   "kod": "cur_power",
+   "deger": 712.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:07",
+   "kod": "cur_voltage",
+   "deger": "2325",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:12",
+   "kod": "cur_current",
+   "deger": "3606",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:12",
+   "kod": "cur_power",
+   "deger": 794.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:12",
+   "kod": "cur_voltage",
+   "deger": "2323",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:22",
+   "kod": "cur_current",
+   "deger": "4185",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:22",
+   "kod": "cur_power",
+   "deger": 932.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:22",
+   "kod": "cur_voltage",
+   "deger": "2320",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:32",
+   "kod": "cur_current",
+   "deger": "4280",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:32",
+   "kod": "cur_power",
+   "deger": 953.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:32",
+   "kod": "cur_voltage",
+   "deger": "2319",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:42",
+   "kod": "cur_current",
+   "deger": "4390",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:42",
+   "kod": "cur_power",
+   "deger": 982.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:42",
+   "kod": "cur_current",
+   "deger": "4384",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:42",
+   "kod": "cur_power",
+   "deger": 981.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:52",
+   "kod": "cur_current",
+   "deger": "4523",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:52",
+   "kod": "cur_power",
+   "deger": 1010.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:03:52",
+   "kod": "cur_voltage",
+   "deger": "2317",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:02",
+   "kod": "cur_current",
+   "deger": "4616",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:02",
+   "kod": "cur_power",
+   "deger": 1032.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:02",
+   "kod": "cur_voltage",
+   "deger": "2316",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:12",
+   "kod": "cur_current",
+   "deger": "4663",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:12",
+   "kod": "cur_power",
+   "deger": 1047.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:12",
+   "kod": "cur_voltage",
+   "deger": "2319",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:22",
+   "kod": "cur_current",
+   "deger": "4704",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:22",
+   "kod": "cur_power",
+   "deger": 1052.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:22",
+   "kod": "cur_voltage",
+   "deger": "2317",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:32",
+   "kod": "cur_current",
+   "deger": "4752",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:32",
+   "kod": "cur_power",
+   "deger": 1068.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:32",
+   "kod": "cur_voltage",
+   "deger": "2316",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:42",
+   "kod": "cur_current",
+   "deger": "4790",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:42",
+   "kod": "cur_power",
+   "deger": 1078.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:42",
+   "kod": "cur_voltage",
+   "deger": "2317",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:52",
+   "kod": "cur_current",
+   "deger": "4888",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:52",
+   "kod": "cur_power",
+   "deger": 1100.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:04:52",
+   "kod": "cur_voltage",
+   "deger": "2316",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:02",
+   "kod": "cur_current",
+   "deger": "4938",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:02",
+   "kod": "cur_power",
+   "deger": 1108.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:02",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:12",
+   "kod": "cur_current",
+   "deger": "4920",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:12",
+   "kod": "cur_power",
+   "deger": 1112.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:12",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:22",
+   "kod": "cur_current",
+   "deger": "5002",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:22",
+   "kod": "cur_power",
+   "deger": 1126.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:22",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:32",
+   "kod": "cur_current",
+   "deger": "5010",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:32",
+   "kod": "cur_power",
+   "deger": 1125.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:32",
+   "kod": "cur_voltage",
+   "deger": "2316",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:42",
+   "kod": "cur_current",
+   "deger": "5048",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:42",
+   "kod": "cur_power",
+   "deger": 1137.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:42",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:52",
+   "kod": "cur_current",
+   "deger": "5087",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:52",
+   "kod": "cur_power",
+   "deger": 1144.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:05:52",
+   "kod": "cur_voltage",
+   "deger": "2309",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:02",
+   "kod": "cur_current",
+   "deger": "5125",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:02",
+   "kod": "cur_power",
+   "deger": 1154.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:02",
+   "kod": "cur_voltage",
+   "deger": "2307",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:12",
+   "kod": "cur_current",
+   "deger": "5173",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:12",
+   "kod": "cur_power",
+   "deger": 1164.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:12",
+   "kod": "cur_voltage",
+   "deger": "2308",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:22",
+   "kod": "cur_current",
+   "deger": "5168",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:22",
+   "kod": "cur_power",
+   "deger": 1165.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:22",
+   "kod": "cur_voltage",
+   "deger": "2310",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:32",
+   "kod": "cur_current",
+   "deger": "5206",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:32",
+   "kod": "cur_power",
+   "deger": 1174.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:42",
+   "kod": "cur_current",
+   "deger": "5575",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:42",
+   "kod": "cur_power",
+   "deger": 1259.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:42",
+   "kod": "cur_voltage",
+   "deger": "2308",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:52",
+   "kod": "cur_current",
+   "deger": "5567",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:52",
+   "kod": "cur_power",
+   "deger": 1258.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:06:52",
+   "kod": "cur_voltage",
+   "deger": "2309",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:02",
+   "kod": "cur_current",
+   "deger": "5631",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:02",
+   "kod": "cur_power",
+   "deger": 1270.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:02",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:12",
+   "kod": "cur_current",
+   "deger": "5659",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:12",
+   "kod": "cur_power",
+   "deger": 1280.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:12",
+   "kod": "cur_voltage",
+   "deger": "2309",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:22",
+   "kod": "cur_current",
+   "deger": "5685",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:22",
+   "kod": "cur_power",
+   "deger": 1284.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:22",
+   "kod": "cur_voltage",
+   "deger": "2316",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:32",
+   "kod": "cur_current",
+   "deger": "5730",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:32",
+   "kod": "cur_power",
+   "deger": 1298.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:35",
    "kod": "add_ele",
-   "deger": 0.025,
+   "deger": 0.1,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:35:23",
-   "kod": "cur_power",
-   "deger": 32.5,
+   "zaman": "2026-12-23 09:07:42",
+   "kod": "cur_current",
+   "deger": "5753",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:35:28",
+   "zaman": "2026-12-23 09:07:42",
    "kod": "cur_power",
-   "deger": 53.5,
+   "deger": 1301.7,
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:35:58",
-   "kod": "cur_power",
-   "deger": 31.3,
+   "zaman": "2026-12-23 09:07:42",
+   "kod": "cur_voltage",
+   "deger": "2315",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:41:15",
-   "kod": "cur_power",
-   "deger": 31.0,
+   "zaman": "2026-12-23 09:07:52",
+   "kod": "cur_current",
+   "deger": "5807",
    "kaynak": "1",
    "id": 7
   },
   {
-   "zaman": "2026-12-10 09:41:59",
+   "zaman": "2026-12-23 09:07:52",
    "kod": "cur_power",
-   "deger": 31.3,
+   "deger": 1316.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:07:52",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:02",
+   "kod": "cur_current",
+   "deger": "5804",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:02",
+   "kod": "cur_power",
+   "deger": 1316.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:02",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:12",
+   "kod": "cur_current",
+   "deger": "5829",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:12",
+   "kod": "cur_power",
+   "deger": 1323.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:22",
+   "kod": "cur_current",
+   "deger": "5855",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:22",
+   "kod": "cur_power",
+   "deger": 1328.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:22",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:32",
+   "kod": "cur_current",
+   "deger": "5870",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:32",
+   "kod": "cur_power",
+   "deger": 1330.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:32",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:42",
+   "kod": "cur_current",
+   "deger": "5890",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:42",
+   "kod": "cur_power",
+   "deger": 1336.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:52",
+   "kod": "cur_current",
+   "deger": "5933",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:52",
+   "kod": "cur_power",
+   "deger": 1346.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:08:52",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:02",
+   "kod": "cur_current",
+   "deger": "5979",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:02",
+   "kod": "cur_power",
+   "deger": 1354.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:02",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:12",
+   "kod": "cur_current",
+   "deger": "5992",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:12",
+   "kod": "cur_power",
+   "deger": 1356.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:22",
+   "kod": "cur_current",
+   "deger": "5970",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:22",
+   "kod": "cur_power",
+   "deger": 1356.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:22",
+   "kod": "cur_voltage",
+   "deger": "2312",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:28",
+   "kod": "cur_current",
+   "deger": "6008",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:28",
+   "kod": "cur_power",
+   "deger": 1356.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:28",
+   "kod": "cur_voltage",
+   "deger": "2307",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:28",
+   "kod": "alarm_set_1",
+   "deger": "BwAAAA==",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:28",
+   "kod": "alarm_set_2",
+   "deger": "AQEAPwMBAQkEAQBQ",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:32",
+   "kod": "cur_current",
+   "deger": "6004",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:32",
+   "kod": "cur_power",
+   "deger": 1357.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:32",
+   "kod": "cur_voltage",
+   "deger": "2305",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:42",
+   "kod": "cur_current",
+   "deger": "6069",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:42",
+   "kod": "cur_power",
+   "deger": 1370.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:42",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:52",
+   "kod": "cur_current",
+   "deger": "6048",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:52",
+   "kod": "cur_power",
+   "deger": 1366.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:09:52",
+   "kod": "cur_voltage",
+   "deger": "2305",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:02",
+   "kod": "cur_current",
+   "deger": "6077",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:02",
+   "kod": "cur_power",
+   "deger": 1370.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:12",
+   "kod": "cur_current",
+   "deger": "6126",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:12",
+   "kod": "cur_power",
+   "deger": 1383.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:12",
+   "kod": "cur_voltage",
+   "deger": "2304",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:22",
+   "kod": "cur_current",
+   "deger": "6095",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:22",
+   "kod": "cur_power",
+   "deger": 1378.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:22",
+   "kod": "cur_voltage",
+   "deger": "2303",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:32",
+   "kod": "cur_current",
+   "deger": "6128",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:32",
+   "kod": "cur_power",
+   "deger": 1387.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:32",
+   "kod": "cur_voltage",
+   "deger": "2305",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:42",
+   "kod": "cur_current",
+   "deger": "6144",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:42",
+   "kod": "cur_power",
+   "deger": 1388.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:42",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:52",
+   "kod": "cur_current",
+   "deger": "6158",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:52",
+   "kod": "cur_power",
+   "deger": 1393.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:10:52",
+   "kod": "cur_voltage",
+   "deger": "2305",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:02",
+   "kod": "cur_current",
+   "deger": "6146",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:02",
+   "kod": "cur_power",
+   "deger": 1390.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:02",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:12",
+   "kod": "cur_current",
+   "deger": "6155",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:12",
+   "kod": "cur_power",
+   "deger": 1391.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:12",
+   "kod": "cur_voltage",
+   "deger": "2304",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:22",
+   "kod": "cur_current",
+   "deger": "6167",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:22",
+   "kod": "cur_power",
+   "deger": 1399.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:22",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:32",
+   "kod": "cur_current",
+   "deger": "6208",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:32",
+   "kod": "cur_power",
+   "deger": 1407.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:32",
+   "kod": "cur_voltage",
+   "deger": "2310",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:42",
+   "kod": "cur_current",
+   "deger": "6213",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:42",
+   "kod": "cur_power",
+   "deger": 1411.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:42",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:52",
+   "kod": "cur_current",
+   "deger": "6195",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:11:52",
+   "kod": "cur_power",
+   "deger": 1405.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:00",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:02",
+   "kod": "cur_current",
+   "deger": "6220",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:02",
+   "kod": "cur_power",
+   "deger": 1410.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:02",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:12",
+   "kod": "cur_current",
+   "deger": "6234",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:12",
+   "kod": "cur_power",
+   "deger": 1417.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:12",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:22",
+   "kod": "cur_current",
+   "deger": "6241",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:22",
+   "kod": "cur_power",
+   "deger": 1419.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:12:22",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:00",
+   "kod": "add_ele",
+   "deger": 0.243,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:00",
+   "kod": "cur_current",
+   "deger": "5902",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:00",
+   "kod": "cur_power",
+   "deger": 1331.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:00",
+   "kod": "cur_voltage",
+   "deger": "2305",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:00",
+   "kod": "alarm_set_1",
+   "deger": "BwAAAA==",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:00",
+   "kod": "alarm_set_2",
+   "deger": "AQEAPwMBAQkEAQBQ",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:10",
+   "kod": "cur_current",
+   "deger": "5871",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:10",
+   "kod": "cur_power",
+   "deger": 1324.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:20",
+   "kod": "cur_current",
+   "deger": "5879",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:20",
+   "kod": "cur_power",
+   "deger": 1326.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:30",
+   "kod": "cur_current",
+   "deger": "5855",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:30",
+   "kod": "cur_power",
+   "deger": 1320.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:30",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:40",
+   "kod": "cur_current",
+   "deger": "5841",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:40",
+   "kod": "cur_power",
+   "deger": 1318.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:40",
+   "kod": "cur_voltage",
+   "deger": "2304",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:50",
+   "kod": "cur_current",
+   "deger": "5845",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:22:50",
+   "kod": "cur_power",
+   "deger": 1317.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:00",
+   "kod": "cur_current",
+   "deger": "5804",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:00",
+   "kod": "cur_power",
+   "deger": 1309.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:10",
+   "kod": "cur_current",
+   "deger": "5830",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:10",
+   "kod": "cur_power",
+   "deger": 1314.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:20",
+   "kod": "cur_current",
+   "deger": "5792",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:20",
+   "kod": "cur_power",
+   "deger": 1306.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:30",
+   "kod": "cur_current",
+   "deger": "5805",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:30",
+   "kod": "cur_power",
+   "deger": 1310.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:30",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:40",
+   "kod": "cur_current",
+   "deger": "5764",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:40",
+   "kod": "cur_power",
+   "deger": 1301.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:40",
+   "kod": "cur_voltage",
+   "deger": "2305",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:50",
+   "kod": "cur_current",
+   "deger": "5727",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:50",
+   "kod": "cur_power",
+   "deger": 1290.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:23:50",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:00",
+   "kod": "cur_current",
+   "deger": "5761",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:00",
+   "kod": "cur_power",
+   "deger": 1298.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:00",
+   "kod": "cur_voltage",
+   "deger": "2305",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:10",
+   "kod": "cur_current",
+   "deger": "5765",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:10",
+   "kod": "cur_power",
+   "deger": 1300.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:20",
+   "kod": "cur_current",
+   "deger": "5733",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:20",
+   "kod": "cur_power",
+   "deger": 1295.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:20",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:30",
+   "kod": "cur_current",
+   "deger": "5748",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:30",
+   "kod": "cur_power",
+   "deger": 1298.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:40",
+   "kod": "cur_current",
+   "deger": "5753",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:40",
+   "kod": "cur_power",
+   "deger": 1296.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:40",
+   "kod": "cur_voltage",
+   "deger": "2301",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:50",
+   "kod": "cur_current",
+   "deger": "5706",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:50",
+   "kod": "cur_power",
+   "deger": 1288.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:24:50",
+   "kod": "cur_voltage",
+   "deger": "2307",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:00",
+   "kod": "cur_current",
+   "deger": "5703",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:00",
+   "kod": "cur_power",
+   "deger": 1296.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:00",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:10",
+   "kod": "cur_current",
+   "deger": "5726",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:10",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:20",
+   "kod": "cur_current",
+   "deger": "5724",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:20",
+   "kod": "cur_power",
+   "deger": 1295.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:20",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:30",
+   "kod": "cur_current",
+   "deger": "5736",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:30",
+   "kod": "cur_power",
+   "deger": 1298.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:30",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:40",
+   "kod": "cur_current",
+   "deger": "5694",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:40",
+   "kod": "cur_power",
+   "deger": 1288.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:50",
+   "kod": "cur_current",
+   "deger": "5696",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:25:50",
+   "kod": "cur_power",
+   "deger": 1289.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:00",
+   "kod": "cur_current",
+   "deger": "5702",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:00",
+   "kod": "cur_power",
+   "deger": 1291.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:00",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:10",
+   "kod": "cur_current",
+   "deger": "5714",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:10",
+   "kod": "cur_power",
+   "deger": 1296.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:10",
+   "kod": "cur_voltage",
+   "deger": "2319",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:20",
+   "kod": "cur_current",
+   "deger": "5738",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:20",
+   "kod": "cur_power",
+   "deger": 1301.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:30",
+   "kod": "cur_current",
+   "deger": "5717",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:30",
+   "kod": "cur_power",
+   "deger": 1297.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:30",
+   "kod": "cur_voltage",
+   "deger": "2322",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:37",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:40",
+   "kod": "cur_current",
+   "deger": "5754",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:40",
+   "kod": "cur_power",
+   "deger": 1300.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:40",
+   "kod": "cur_voltage",
+   "deger": "2320",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:50",
+   "kod": "cur_current",
+   "deger": "5732",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:50",
+   "kod": "cur_power",
+   "deger": 1297.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:26:50",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:00",
+   "kod": "cur_current",
+   "deger": "5730",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:00",
+   "kod": "cur_power",
+   "deger": 1298.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:10",
+   "kod": "cur_current",
+   "deger": "5754",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:10",
+   "kod": "cur_power",
+   "deger": 1301.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:20",
+   "kod": "cur_current",
+   "deger": "5763",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:20",
+   "kod": "cur_power",
+   "deger": 1305.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:20",
+   "kod": "cur_voltage",
+   "deger": "2312",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:30",
+   "kod": "cur_current",
+   "deger": "5744",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:30",
+   "kod": "cur_power",
+   "deger": 1300.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:30",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:38",
+   "kod": "cur_current",
+   "deger": "5786",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:38",
+   "kod": "cur_power",
+   "deger": 1311.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:38",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:40",
+   "kod": "cur_current",
+   "deger": "5754",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:40",
+   "kod": "cur_power",
+   "deger": 1302.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:40",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:50",
+   "kod": "cur_current",
+   "deger": "5798",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:50",
+   "kod": "cur_power",
+   "deger": 1313.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:27:50",
+   "kod": "cur_voltage",
+   "deger": "2312",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:00",
+   "kod": "cur_current",
+   "deger": "5755",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:00",
+   "kod": "cur_power",
+   "deger": 1300.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:00",
+   "kod": "cur_voltage",
+   "deger": "2311",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:10",
+   "kod": "cur_current",
+   "deger": "5754",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:10",
+   "kod": "cur_power",
+   "deger": 1302.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:10",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:20",
+   "kod": "cur_current",
+   "deger": "5773",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:20",
+   "kod": "cur_power",
+   "deger": 1306.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:20",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:30",
+   "kod": "cur_current",
+   "deger": "5785",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:30",
+   "kod": "cur_power",
+   "deger": 1312.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:30",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:40",
+   "kod": "cur_current",
+   "deger": "5808",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:40",
+   "kod": "cur_power",
+   "deger": 1315.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:40",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:50",
+   "kod": "cur_current",
+   "deger": "5776",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:50",
+   "kod": "cur_power",
+   "deger": 1309.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:28:50",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:00",
+   "kod": "cur_current",
+   "deger": "5794",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:00",
+   "kod": "cur_power",
+   "deger": 1313.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:00",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:10",
+   "kod": "cur_current",
+   "deger": "5822",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:10",
+   "kod": "cur_power",
+   "deger": 1318.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:10",
+   "kod": "cur_voltage",
+   "deger": "2311",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:20",
+   "kod": "cur_current",
+   "deger": "5814",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:20",
+   "kod": "cur_power",
+   "deger": 1316.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:20",
+   "kod": "cur_voltage",
+   "deger": "2310",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:30",
+   "kod": "cur_current",
+   "deger": "5804",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:30",
+   "kod": "cur_power",
+   "deger": 1312.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:30",
+   "kod": "cur_voltage",
+   "deger": "2309",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:40",
+   "kod": "cur_current",
+   "deger": "5835",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:40",
+   "kod": "cur_power",
+   "deger": 1320.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:40",
+   "kod": "cur_voltage",
+   "deger": "2308",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:50",
+   "kod": "cur_current",
+   "deger": "5829",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:50",
+   "kod": "cur_power",
+   "deger": 1319.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:29:50",
+   "kod": "cur_voltage",
+   "deger": "2309",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:00",
+   "kod": "cur_current",
+   "deger": "5877",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:00",
+   "kod": "cur_power",
+   "deger": 1326.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:00",
+   "kod": "cur_voltage",
+   "deger": "2308",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:10",
+   "kod": "cur_power",
+   "deger": 1327.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:20",
+   "kod": "cur_current",
+   "deger": "5903",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:20",
+   "kod": "cur_power",
+   "deger": 1334.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:20",
+   "kod": "cur_voltage",
+   "deger": "2307",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:30",
+   "kod": "cur_current",
+   "deger": "5904",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:30",
+   "kod": "cur_power",
+   "deger": 1333.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:38",
+   "kod": "cur_current",
+   "deger": "5880",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:38",
+   "kod": "cur_power",
+   "deger": 1330.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:40",
+   "kod": "cur_current",
+   "deger": "5891",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:40",
+   "kod": "cur_power",
+   "deger": 1332.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:50",
+   "kod": "cur_current",
+   "deger": "5866",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:50",
+   "kod": "cur_power",
+   "deger": 1324.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:30:50",
+   "kod": "cur_voltage",
+   "deger": "2308",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:00",
+   "kod": "cur_current",
+   "deger": "5887",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:00",
+   "kod": "cur_power",
+   "deger": 1332.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:00",
+   "kod": "cur_voltage",
+   "deger": "2307",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:10",
+   "kod": "cur_current",
+   "deger": "5930",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:10",
+   "kod": "cur_power",
+   "deger": 1338.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:10",
+   "kod": "cur_voltage",
+   "deger": "2306",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:11",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:20",
+   "kod": "cur_current",
+   "deger": "5927",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:20",
+   "kod": "cur_power",
+   "deger": 1340.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:20",
+   "kod": "cur_voltage",
+   "deger": "2307",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:30",
+   "kod": "cur_current",
+   "deger": "5942",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:30",
+   "kod": "cur_power",
+   "deger": 1343.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:30",
+   "kod": "cur_voltage",
+   "deger": "2308",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:40",
+   "kod": "cur_current",
+   "deger": "5925",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:40",
+   "kod": "cur_power",
+   "deger": 1344.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:40",
+   "kod": "cur_voltage",
+   "deger": "2318",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:50",
+   "kod": "cur_current",
+   "deger": "5902",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:31:50",
+   "kod": "cur_power",
+   "deger": 1338.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:00",
+   "kod": "cur_current",
+   "deger": "5919",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:00",
+   "kod": "cur_power",
+   "deger": 1335.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:00",
+   "kod": "cur_voltage",
+   "deger": "2319",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:10",
+   "kod": "cur_current",
+   "deger": "5888",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:10",
+   "kod": "cur_power",
+   "deger": 1337.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:20",
+   "kod": "cur_current",
+   "deger": "5904",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:20",
+   "kod": "cur_power",
+   "deger": 1341.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:30",
+   "kod": "cur_current",
+   "deger": "5919",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:30",
+   "kod": "cur_power",
+   "deger": 1346.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:40",
+   "kod": "cur_power",
+   "deger": 1343.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:40",
+   "kod": "cur_voltage",
+   "deger": "2320",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:50",
+   "kod": "cur_current",
+   "deger": "5958",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:50",
+   "kod": "cur_power",
+   "deger": 1352.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:32:50",
+   "kod": "cur_voltage",
+   "deger": "2319",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:00",
+   "kod": "cur_current",
+   "deger": "5952",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:00",
+   "kod": "cur_power",
+   "deger": 1350.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:00",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:10",
+   "kod": "cur_current",
+   "deger": "5969",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:10",
+   "kod": "cur_power",
+   "deger": 1350.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:10",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:20",
+   "kod": "cur_current",
+   "deger": "5931",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:20",
+   "kod": "cur_power",
+   "deger": 1343.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:20",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:30",
+   "kod": "cur_current",
+   "deger": "5936",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:30",
+   "kod": "cur_power",
+   "deger": 1347.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:30",
+   "kod": "cur_voltage",
+   "deger": "2316",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:38",
+   "kod": "cur_current",
+   "deger": "5948",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:38",
+   "kod": "cur_power",
+   "deger": 1347.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:40",
+   "kod": "cur_current",
+   "deger": "5963",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:40",
+   "kod": "cur_power",
+   "deger": 1353.3,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:40",
+   "kod": "cur_voltage",
+   "deger": "2315",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:50",
+   "kod": "cur_current",
+   "deger": "5970",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:50",
+   "kod": "cur_power",
+   "deger": 1351.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:33:50",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:00",
+   "kod": "cur_current",
+   "deger": "5995",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:00",
+   "kod": "cur_power",
+   "deger": 1357.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:00",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:10",
+   "kod": "cur_power",
+   "deger": 1356.6,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:20",
+   "kod": "cur_current",
+   "deger": "6007",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:20",
+   "kod": "cur_power",
+   "deger": 1361.4,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:30",
+   "kod": "cur_current",
+   "deger": "5982",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:30",
+   "kod": "cur_power",
+   "deger": 1355.0,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:30",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:40",
+   "kod": "cur_current",
+   "deger": "5973",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:40",
+   "kod": "cur_power",
+   "deger": 1354.9,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:40",
+   "kod": "cur_voltage",
+   "deger": "2314",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:50",
+   "kod": "cur_current",
+   "deger": "5990",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:50",
+   "kod": "cur_power",
+   "deger": 1355.5,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:34:50",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:00",
+   "kod": "cur_current",
+   "deger": "6035",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:00",
+   "kod": "cur_power",
+   "deger": 1366.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:00",
+   "kod": "cur_voltage",
+   "deger": "2312",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:10",
+   "kod": "cur_current",
+   "deger": "5980",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:10",
+   "kod": "cur_power",
+   "deger": 1354.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:10",
+   "kod": "cur_voltage",
+   "deger": "2313",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:20",
+   "kod": "cur_current",
+   "deger": "6012",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:20",
+   "kod": "cur_power",
+   "deger": 1359.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:20",
+   "kod": "cur_voltage",
+   "deger": "2312",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:30",
+   "kod": "cur_current",
+   "deger": "6017",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:30",
+   "kod": "cur_power",
+   "deger": 1365.7,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:38",
+   "kod": "add_ele",
+   "deger": 0.1,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:40",
+   "kod": "cur_current",
+   "deger": "6011",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:40",
+   "kod": "cur_power",
+   "deger": 1361.2,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:40",
+   "kod": "cur_voltage",
+   "deger": "2310",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:50",
+   "kod": "cur_current",
+   "deger": "6031",
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:50",
+   "kod": "cur_power",
+   "deger": 1364.8,
+   "kaynak": "1",
+   "id": 7
+  },
+  {
+   "zaman": "2026-12-23 09:35:50",
+   "kod": "cur_voltage",
+   "deger": "2309",
    "kaynak": "1",
    "id": 7
   }
