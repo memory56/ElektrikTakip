@@ -1300,6 +1300,35 @@
     }
    },
    "mesaj": "Klima 1 kış planı günde 2 saate indirildi (Ara–Mar, ~2,7 kWh/gün)"
+  },
+  {
+   "id": "2026-12-23-termosifon-3gun",
+   "tip": "cihazAlanlar",
+   "cihaz": "Termosifon",
+   "alanlar": {
+    "ihtiyac": null,
+    "planSaat": null,
+    "mod": "kwh",
+    "gh": 3,
+    "aylik": {
+     "0": 2.25,
+     "1": 2.25,
+     "2": 2.25,
+     "3": 2.25,
+     "4": 2.25,
+     "5": 2.25,
+     "6": 2.25,
+     "7": 2.25,
+     "8": 2.25,
+     "9": 2.25,
+     "10": 2.25,
+     "11": 2.25
+    },
+    "ilkSaatKwh": 1.5,
+    "saatKwh": 1.5,
+    "kaynak": "olculen"
+   },
+   "mesaj": "Termosifon planı: haftada 3 gün, günde 1,5 saat (2,25 kWh/gün kullanılan; ort. ~0,96 kWh/gün)"
   }
  ]
 }
