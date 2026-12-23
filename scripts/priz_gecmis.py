@@ -13,6 +13,8 @@ api = Tuya(os.environ["TUYA_ACCESS_ID"].strip(), os.environ["TUYA_ACCESS_SECRET"
            HOSTS.get((os.environ.get("TUYA_REGION") or "eu").strip() or "eu", HOSTS["eu"]))
 api.login()
 sc = olcekler(api, did)
+
+
 def oku(ad, yol):
     try:
         return api.get(yol)
@@ -26,7 +28,15 @@ durum = oku("durum", f"/v1.0/devices/{did}/status")
 ozellik = oku("özellikler", f"/v1.0/devices/{did}/specifications")
 model = oku("model", f"/v2.0/cloud/thing/{did}/shadow/properties")
 simdi = datetime.now(TR)
-lg = loglar(api, did, os.environ.get("KODLAR") or "switch_1,cur_power,add_ele,countdown_1", int((simdi - timedelta(hours=saat)).timestamp() * 1000), int(simdi.timestamp() * 1000))
+# Tuya, cihazda bulunmayan bir kod istenirse tüm sorguyu reddeder (40000303); yalnızca var olanları iste
+istenen = [k for k in (os.environ.get("KODLAR") or "").split(",") if k] or [x["code"] for x in durum or []] \
+    or ["switch_1", "cur_power", "add_ele", "countdown_1"]
+lg = []
+for kod in istenen:
+    try:
+        lg += loglar(api, did, kod, int((simdi - timedelta(hours=saat)).timestamp() * 1000), int(simdi.timestamp() * 1000))
+    except Exception as e:
+        print(f"{kod}: kayıt okunamadı: {e}")
 out = []
 for l in sorted(lg, key=lambda x: int(x["event_time"])):
     v = l.get("value")
