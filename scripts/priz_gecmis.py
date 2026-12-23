@@ -14,7 +14,14 @@ api = Tuya(os.environ["TUYA_ACCESS_ID"].strip(), os.environ["TUYA_ACCESS_SECRET"
 api.login()
 sc = olcekler(api, did)
 simdi = datetime.now(TR)
-lg = loglar(api, did, os.environ.get("KODLAR") or "switch_1,cur_power,add_ele,countdown_1", int((simdi - timedelta(hours=saat)).timestamp() * 1000), int(simdi.timestamp() * 1000))
+kodlar = os.environ.get("KODLAR") or "switch_1,cur_power,add_ele,countdown_1"
+try:  # cihazın desteklemediği kod sorguyu bozar (40000303); yalnız desteklenenleri iste (ör. TOMZN sigortada 'switch')
+    destek = {x["code"] for x in api.get(f"/v1.0/devices/{did}/specifications").get("status", [])}
+    if destek and not os.environ.get("KODLAR"):
+        kodlar = ",".join([c for c in kodlar.split(",") if c in destek] + (["switch"] if "switch" in destek else [])) or kodlar
+except Exception as e:
+    print("kodlar okunamadı:", e)
+lg = loglar(api, did, kodlar, int((simdi - timedelta(hours=saat)).timestamp() * 1000), int(simdi.timestamp() * 1000))
 out = []
 for l in sorted(lg, key=lambda x: int(x["event_time"])):
     v = l.get("value")
