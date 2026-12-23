@@ -172,7 +172,9 @@ def main():
         did = d["id"]
         status = {s["code"]: s["value"] for s in d.get("status", [])}
         if "cur_power" not in status and "add_ele" not in status:
-            continue  # enerji ölçmeyen cihaz
+            # enerji ölçmeyen ya da farklı kodlarla ölçen cihaz (ör. akıllı sigorta): teşhis için kodları yaz
+            print(f"  atlandı: {d.get('name')} [{d.get('category')}] kodlar: {', '.join(sorted(status))}")
+            continue
         sc = olcekler(api, did)
         bas_ms, bit_ms = int(bas.timestamp() * 1000), int(bit.timestamp() * 1000)
         gun, yontem, guc = None, None, None
