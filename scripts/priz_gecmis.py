@@ -13,6 +13,18 @@ api = Tuya(os.environ["TUYA_ACCESS_ID"].strip(), os.environ["TUYA_ACCESS_SECRET"
            HOSTS.get((os.environ.get("TUYA_REGION") or "eu").strip() or "eu", HOSTS["eu"]))
 api.login()
 sc = olcekler(api, did)
+def oku(ad, yol):
+    try:
+        return api.get(yol)
+    except Exception as e:
+        print(f"{ad} okunamadı: {e}")
+        return None
+
+
+# Anlık durum ile cihazın desteklediği ayar/komutlar (yalnızca okuma)
+durum = oku("durum", f"/v1.0/devices/{did}/status")
+ozellik = oku("özellikler", f"/v1.0/devices/{did}/specifications")
+model = oku("model", f"/v2.0/cloud/thing/{did}/shadow/properties")
 simdi = datetime.now(TR)
 lg = loglar(api, did, os.environ.get("KODLAR") or "switch_1,cur_power,add_ele,countdown_1", int((simdi - timedelta(hours=saat)).timestamp() * 1000), int(simdi.timestamp() * 1000))
 out = []
@@ -22,5 +34,6 @@ for l in sorted(lg, key=lambda x: int(x["event_time"])):
     if l["code"] == "add_ele": v = round(float(v) * 10 ** -sc.get("add_ele", 3), 3)
     out.append({"zaman": datetime.fromtimestamp(int(l["event_time"]) / 1000, TR).strftime("%Y-%m-%d %H:%M:%S"),
                 "kod": l["code"], "deger": v, "kaynak": l.get("event_from"), "id": l.get("event_id")})
-(ROOT / "priz_gecmis.json").write_text(json.dumps({"priz": did, "olusturma": simdi.strftime("%Y-%m-%d %H:%M"), "kayitlar": out}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+(ROOT / "priz_gecmis.json").write_text(json.dumps({"priz": did, "olusturma": simdi.strftime("%Y-%m-%d %H:%M"), "durum": durum,
+    "ozellikler": ozellik, "tumDegerler": model, "kayitlar": out}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(len(out), "kayıt")
