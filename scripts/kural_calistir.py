@@ -2,7 +2,7 @@
 """kurallar.json'daki akıllı priz kurallarını uygular (ör. termosifon günde 1,5 kWh'yi geçince kapat).
 
 - Bugünkü (TSİ gece yarısından beri) tüketim Tuya cihaz kayıtlarındaki 'add_ele' değerlerinden toplanır.
-- Sınır aşılmışsa ve priz açıksa 'switch_1' kapatılır.
+- Sınır aşılmışsa ve priz açıksa 'switch_1' (akıllı sigortada 'switch') kapatılır.
 - Kural günde bir kez uygulanır: kapattıktan sonra priz elle açılırsa o gün tekrar kapatılmaz (banyo öncesi açma).
 - Durum kural_durum.json'a yazılır (uygulama bunu gösterir).
 """
@@ -48,7 +48,8 @@ def main():
             sc = olcekler(api, did)
             kwh = bugun_kwh(api, did, sc)
             st = {s["code"]: s["value"] for s in api.get(f"/v1.0/devices/{did}/status")}
-            acik = bool(st.get("switch_1"))
+            anahtar = "switch_1" if "switch_1" in st else "switch"  # akıllı sigortada (dlq) kod "switch"
+            acik = bool(st.get(anahtar))
         except Exception as e:
             print(f"{k['ad']}: okunamadı: {e}"); d["hata"] = str(e)[:200]; continue
         # depoya gereksiz kayıt düşmemek için yalnızca anlamlı değişimde güncelle (≥0,05 kWh, aç/kapa, kapatma)
@@ -59,7 +60,7 @@ def main():
         print(f"{k['ad']}: bugün {kwh} kWh / sınır {k['gunlukLimitKwh']} · priz {'açık' if acik else 'kapalı'}")
         if kwh >= k["gunlukLimitKwh"] and acik and not d.get("kapatildi"):
             try:
-                api.post(f"/v1.0/devices/{did}/commands", {"commands": [{"code": "switch_1", "value": False}]})
+                api.post(f"/v1.0/devices/{did}/commands", {"commands": [{"code": anahtar, "value": False}]})
                 d["kapatildi"] = simdi.strftime("%H:%M"); d["acik"] = False
                 print(f"  → sınır aşıldı, priz kapatıldı ({d['kapatildi']})")
             except Exception as e:
