@@ -1285,6 +1285,21 @@
     "kaynak": "olculen"
    },
    "mesaj": "Klima 1 ölçüme göre güncellendi: 1,35 kWh/saat, 1.370 W (23 Ara 2026, 2 saatlik ölçüm)"
+  },
+  {
+   "id": "2026-12-23-klima1-plan-2saat",
+   "tip": "cihazAlanlar",
+   "cihaz": "Klima 1",
+   "alanlar": {
+    "planSaat": {
+     "11": 2,
+     "0": 2,
+     "1": 2,
+     "2": 2,
+     "3": 0.5
+    }
+   },
+   "mesaj": "Klima 1 kış planı günde 2 saate indirildi (Ara–Mar, ~2,7 kWh/gün)"
   }
  ]
 }
