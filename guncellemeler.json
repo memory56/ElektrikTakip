@@ -1273,6 +1273,16 @@
    "bit": "2027-01-14",
    "kwh": 2.4,
    "mesaj": "Ocak yokluğu güncellendi: 1–14 Oca 2027, 2,4 kWh/gün (dönüş 15 Ocak akşamı)"
+  },
+  {
+   "id": "2026-12-23-klima1-tomzn-olcum",
+   "tip": "cihazAlanlar",
+   "cihaz": "Klima 1",
+   "alanlar": {
+    "ilkSaatKwh": 1.32,
+    "saatKwh": 1.36
+   },
+   "mesaj": "Klima 1: TOMZN ölçümüne göre ilk saat 1,32, sonraki saatler 1,36 kWh (23 Ara, 2 saat ısıtma)"
   }
  ]
 }
