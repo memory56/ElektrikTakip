@@ -2,61 +2,12 @@
  "aciklama": "Sohbetten hazırlanan tek seferlik ayar güncellemeleri. Uygulama girişte okur, her işlemi bir kez uygular.",
  "islemler": [
   {
-   "id": "2026-10-22-yokluk-kasim",
-   "tip": "yokluk",
-   "bas": "2026-10-31",
-   "bit": "2026-11-09",
-   "kwh": 2.5,
-   "mesaj": "Yokluk dönemi eklendi: 31 Eki – 9 Kas, 2,5 kWh/gün"
-  },
-  {
-   "id": "2026-10-22-yokluk-aralik",
-   "tip": "yokluk",
-   "bas": "2026-12-25",
-   "bit": "2026-12-31",
-   "kwh": 2.5,
-   "mesaj": "25–31 Ara yokluk tüketimi 2,5 kWh/gün olarak güncellendi"
-  },
-  {
    "id": "2026-10-23-endeks-ilk",
    "tip": "endeks",
    "tarih": "2026-10-23",
    "saat": "12:30",
    "endeks": 34964.7,
    "mesaj": "İlk sayaç okuması eklendi: 34.964,7 (23.10.2026 12:30)"
-  },
-  {
-   "id": "2026-10-29-yokluk-kasim",
-   "tip": "yokluk",
-   "eskiBas": "2026-10-31",
-   "bas": "2026-10-30",
-   "bit": "2026-11-09",
-   "kwh": 2.0,
-   "mesaj": "Yokluk dönemi güncellendi: 30 Eki – 9 Kas, 2,0 kWh/gün"
-  },
-  {
-   "id": "2026-10-29-yokluk-aralik",
-   "tip": "yokluk",
-   "bas": "2026-12-25",
-   "bit": "2026-12-31",
-   "kwh": 2.0,
-   "mesaj": "25–31 Ara yokluk tüketimi 2,0 kWh/gün olarak güncellendi"
-  },
-  {
-   "id": "2026-10-29b-yokluk-kasim",
-   "tip": "yokluk",
-   "bas": "2026-10-30",
-   "bit": "2026-11-09",
-   "kwh": 2.2,
-   "mesaj": "Yokluk dönemi: 30 Eki – 9 Kas, 2,2 kWh/gün (modem dahil)"
-  },
-  {
-   "id": "2026-10-29b-yokluk-aralik",
-   "tip": "yokluk",
-   "bas": "2026-12-25",
-   "bit": "2026-12-31",
-   "kwh": 2.2,
-   "mesaj": "25–31 Ara: 2,2 kWh/gün (modem dahil)"
   },
   {
    "id": "2026-10-29-priz-modem",
@@ -94,52 +45,12 @@
    "mesaj": "2027 bütçesi eklendi: kış 10 · bahar/güz 6 · yaz 8 kWh/gün"
   },
   {
-   "id": "2026-11-11-yokluk-kasim-uzatma",
-   "tip": "yokluk",
-   "bas": "2026-10-30",
-   "bit": "2026-11-16",
-   "kwh": 2.2,
-   "mesaj": "Yokluk dönemi uzatıldı: 30 Eki – 16 Kas, 2,2 kWh/gün (dönüş 17 Kas)"
-  },
-  {
-   "id": "2026-11-15-yokluk-kasim-olculen",
-   "tip": "yokluk",
-   "bas": "2026-10-30",
-   "bit": "2026-11-16",
-   "kwh": 1.9,
-   "mesaj": "Yokluk tüketimi ölçüme göre güncellendi: 30 Eki – 16 Kas, 1,9 kWh/gün"
-  },
-  {
-   "id": "2026-11-15-yokluk-aralik-olculen",
-   "tip": "yokluk",
-   "bas": "2026-12-25",
-   "bit": "2026-12-31",
-   "kwh": 1.9,
-   "mesaj": "25–31 Ara yokluk tüketimi 1,9 kWh/gün (ölçülen)"
-  },
-  {
    "id": "2026-11-17-endeks-donus",
    "tip": "endeks",
    "tarih": "2026-11-17",
    "saat": "12:30",
    "endeks": 35056.708,
-   "mesaj": "Dönüş sayaç okuması eklendi: 35.056,708 (17.11.2026 12:30)"
-  },
-  {
-   "id": "2026-11-17-yokluk-kasim-sayac",
-   "tip": "yokluk",
-   "bas": "2026-10-30",
-   "bit": "2026-11-16",
-   "kwh": 2.4,
-   "mesaj": "Yokluk tüketimi sayaca göre: 30 Eki – 16 Kas, 2,4 kWh/gün"
-  },
-  {
-   "id": "2026-11-17-yokluk-aralik-sayac",
-   "tip": "yokluk",
-   "bas": "2026-12-25",
-   "bit": "2026-12-31",
-   "kwh": 2.4,
-   "mesaj": "25–31 Ara yokluk tüketimi 2,4 kWh/gün (sayaçtan)"
+   "mesaj": "Sayaç okuması eklendi: 35.056,708 (17.11.2026 12:30)"
   },
   {
    "id": "fatura-2026-11",
@@ -1228,15 +1139,7 @@
     180,
     310
    ],
-   "mesaj": "2027 aylık hedefleri eklendi: toplam 2.668 kWh (Ocak 180, yokluk dahil)"
-  },
-  {
-   "id": "2026-12-21-yokluk-ocak-2027",
-   "tip": "yokluk",
-   "bas": "2027-01-01",
-   "bit": "2027-01-17",
-   "kwh": 2.4,
-   "mesaj": "Yokluk dönemi eklendi: 1–17 Oca 2027, 2,4 kWh/gün (İstanbul)"
+   "mesaj": "2027 aylık hedefleri eklendi: toplam 2.668 kWh"
   },
   {
    "id": "fatura-2026-12",
@@ -1265,14 +1168,6 @@
    "prizId": "bf53d7d4aa339490f2iclq",
    "cihaz": "Klima 1",
    "mesaj": "TOMZN akıllı sigorta Klima 1 ile eşleştirildi (23 Ara 2026'dan itibaren ölçülen)"
-  },
-  {
-   "id": "2026-12-23-yokluk-ocak-2027-donus15",
-   "tip": "yokluk",
-   "bas": "2027-01-01",
-   "bit": "2027-01-14",
-   "kwh": 2.4,
-   "mesaj": "Ocak yokluğu güncellendi: 1–14 Oca 2027, 2,4 kWh/gün (dönüş 15 Ocak akşamı)"
   },
   {
    "id": "2026-12-23-klima1-olculen",
