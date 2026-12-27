@@ -1224,6 +1224,14 @@
     "kaynak": "olculen"
    },
    "mesaj": "Termosifon planı: haftada 3 gün, günde 1,5 saat (2,25 kWh/gün kullanılan; ort. ~0,96 kWh/gün)"
+  },
+  {
+   "id": "2026-12-27-yokluk-ocak-2027-bitis15",
+   "tip": "yokluk",
+   "bas": "2027-01-01",
+   "bit": "2027-01-15",
+   "kwh": 2.4,
+   "mesaj": "Ocak yokluğu güncellendi: 1–15 Oca 2027, 2,4 kWh/gün"
   }
  ]
 }
