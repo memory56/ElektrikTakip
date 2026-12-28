@@ -1237,9 +1237,10 @@
    "id": "2026-12-28-yokluk-aralik-2026",
    "tip": "yokluk",
    "bas": "2026-12-24",
+   "eskiBas": "2026-12-25",
    "bit": "2026-12-31",
    "kwh": 2.4,
-   "mesaj": "Aralık yokluğu: 24–31 Ara 2026, 2,4 kWh/gün"
+   "mesaj": "Aralık yokluğu güncellendi: 24–31 Ara 2026, 2,4 kWh/gün (Eki–Kas yokluğunda sayaçtan hesaplanan)"
   },
   {
    "id": "2026-12-28-yokluk-ocak-2027-bitis16",
