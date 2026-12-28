@@ -1232,6 +1232,22 @@
    "bit": "2027-01-15",
    "kwh": 2.4,
    "mesaj": "Ocak yokluğu güncellendi: 1–15 Oca 2027, 2,4 kWh/gün"
+  },
+  {
+   "id": "2026-12-28-yokluk-aralik-2026",
+   "tip": "yokluk",
+   "bas": "2026-12-24",
+   "bit": "2026-12-31",
+   "kwh": 2.4,
+   "mesaj": "Aralık yokluğu: 24–31 Ara 2026, 2,4 kWh/gün"
+  },
+  {
+   "id": "2026-12-28-yokluk-ocak-2027-bitis16",
+   "tip": "yokluk",
+   "bas": "2027-01-01",
+   "bit": "2027-01-16",
+   "kwh": 2.4,
+   "mesaj": "Ocak yokluğu güncellendi: 1–16 Oca 2027, 2,4 kWh/gün"
   }
  ]
 }
