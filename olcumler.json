@@ -65,14 +65,17 @@
     "2026-12-23": 1.634,
     "2026-12-24": 1.681,
     "2026-12-25": 0.0,
-    "2026-12-26": 0.0
+    "2026-12-26": 0.0,
+    "2026-12-28": 0.0,
+    "2026-12-29": 0.0,
+    "2026-12-30": 0.0
    },
    "ad": "3 - Termosifon",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
-   "yontem": "add_ele",
+   "anlikZaman": "2026-12-31 12:49",
+   "yontem": "cur_power",
    "guc": {
     "calismaW": 1879,
     "maksW": 1879,
@@ -143,7 +146,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
+   "anlikZaman": "2026-12-31 12:49",
    "yontem": "cur_power",
    "guc": {
     "calismaW": 1902,
@@ -233,14 +236,14 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
+   "anlikZaman": "2026-12-31 12:49",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 17,
     "maksW": 17,
     "beklemeW": 0.0,
     "kayit": 1,
-    "tarih": "2026-12-30"
+    "tarih": "2026-12-31"
    }
   },
   "608610038caab5dfba47": {
@@ -310,7 +313,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
+   "anlikZaman": "2026-12-31 12:49",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1856,
@@ -390,14 +393,15 @@
     "2026-12-26": 0.0,
     "2026-12-27": 0.001,
     "2026-12-28": 0.0,
-    "2026-12-29": 0.0
+    "2026-12-29": 0.0,
+    "2026-12-30": 0.0
    },
    "ad": "7- Air Fryer",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
-   "yontem": "add_ele",
+   "anlikZaman": "2026-12-31 12:49",
+   "yontem": "cur_power",
    "guc": {
     "calismaW": 1338,
     "maksW": 1356,
@@ -486,7 +490,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
+   "anlikZaman": "2026-12-31 12:49",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 73,
@@ -573,7 +577,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
+   "anlikZaman": "2026-12-31 12:49",
    "yontem": "cur_power",
    "guc": {
     "calismaW": 61,
@@ -655,7 +659,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
+   "anlikZaman": "2026-12-31 12:49",
    "guc": {
     "calismaW": 1338,
     "maksW": 1345,
@@ -741,7 +745,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
+   "anlikZaman": "2026-12-31 12:49",
    "guc": {
     "calismaW": 44,
     "maksW": 44,
@@ -825,13 +829,14 @@
     "2026-12-26": 0.009,
     "2026-12-27": 0.008,
     "2026-12-28": 0.008,
-    "2026-12-29": 0.007
+    "2026-12-29": 0.007,
+    "2026-12-30": 0.007
    },
    "ad": "10-Halı Isıtıcı",
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
+   "anlikZaman": "2026-12-31 12:49",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1085,
@@ -851,13 +856,14 @@
     "2026-12-26": 0.0,
     "2026-12-27": 0.001,
     "2026-12-28": 0.001,
-    "2026-12-29": 0.001
+    "2026-12-29": 0.001,
+    "2026-12-30": 0.0
    },
    "ad": "TOMZN",
    "kategori": "dlq",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2026-12-30 23:52",
+   "anlikZaman": "2026-12-31 12:49",
    "guc": {
     "calismaW": 5,
     "maksW": 6,
@@ -868,5 +874,5 @@
    "yontem": "add_ele"
   }
  },
- "guncelleme": "2026-12-30 23:52"
+ "guncelleme": "2026-12-31 12:49"
 }
