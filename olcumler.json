@@ -75,7 +75,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "yontem": "cur_power",
    "guc": {
     "calismaW": 1879,
@@ -147,7 +147,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "yontem": "cur_power",
    "guc": {
     "calismaW": 1902,
@@ -237,7 +237,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 17,
@@ -314,7 +314,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1856,
@@ -402,7 +402,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "yontem": "cur_power",
    "guc": {
     "calismaW": 1338,
@@ -492,7 +492,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 73,
@@ -579,7 +579,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "yontem": "cur_power",
    "guc": {
     "calismaW": 61,
@@ -661,7 +661,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "guc": {
     "calismaW": 1338,
     "maksW": 1345,
@@ -747,7 +747,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "guc": {
     "calismaW": 44,
     "maksW": 44,
@@ -839,7 +839,7 @@
    "kategori": "cz",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "yontem": "add_ele",
    "guc": {
     "calismaW": 1085,
@@ -867,7 +867,7 @@
    "kategori": "dlq",
    "online": true,
    "anlikW": 0.0,
-   "anlikZaman": "2027-01-01 00:00",
+   "anlikZaman": "2027-01-01 13:10",
    "guc": {
     "calismaW": 5,
     "maksW": 6,
@@ -878,5 +878,5 @@
    "yontem": "add_ele"
   }
  },
- "guncelleme": "2027-01-01 00:00"
+ "guncelleme": "2027-01-01 13:10"
 }
